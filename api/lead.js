@@ -21,7 +21,20 @@ module.exports = async (req, res) => {
   }
 
   // Vercel parses JSON bodies automatically; guard just in case.
-  const data = (req.body && typeof req.body === 'object') ? req.body : safeParse(req.body);
+  const raw = (req.body && typeof req.body === 'object') ? req.body : safeParse(req.body);
+
+  // Honeypot: real visitors never see or fill the "website" field. Bots do.
+  // Answer as if it worked so the bot moves on, but deliver nothing.
+  if (raw.website) {
+    res.status(200).json({ ok: true });
+    return;
+  }
+
+  // Cap every field so a junk submission can't flood the CRM.
+  const data = {};
+  for (const [k, v] of Object.entries(raw).slice(0, 40)) {
+    data[k] = Array.isArray(v) ? v.slice(0, 10).map(x => String(x).slice(0, 100)) : String(v ?? '').slice(0, 2000);
+  }
   const name = String(data.name || '').trim();
   if (!name) {
     res.status(400).json({ ok: false, error: 'Name is required' });

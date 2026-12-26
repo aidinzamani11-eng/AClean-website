@@ -2458,13 +2458,30 @@
     fetch('/api/lead', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload)
-    }).finally(() => {
+    }).then(function(r) {
+      return r.json().catch(function() { return {}; }).then(function(j) {
+        if (!r.ok || j.ok === false) throw new Error('lead not delivered');
+      });
+    }).then(function() {
+      if (window.gtag) gtag('event', 'conversion', { send_to: 'AW-17440107935', event_category: 'lead', event_label: 'quote_request' });
       const card = form.closest('.quote-form-card');
       const header = card.querySelector('.qf-header');
       const success = card.querySelector('.qf-success');
       if (header) header.style.display = 'none';
       form.style.display = 'none';
       if (success) success.classList.add('active');
+    }).catch(function() {
+      btn.disabled = false;
+      btn.textContent = 'Try again';
+      var err = form.querySelector('.qf-send-error');
+      if (!err) {
+        err = document.createElement('p');
+        err.className = 'qf-send-error';
+        err.setAttribute('role', 'alert');
+        err.style.cssText = 'margin:12px 0 0;color:#ff8a80;font-size:0.9rem;line-height:1.5';
+        btn.insertAdjacentElement('afterend', err);
+      }
+      err.innerHTML = 'Your request didn\u2019t go through. Your details are still here, so try again, or call us at <a href="tel:+12364731857" style="color:inherit;text-decoration:underline">(236) 473-1857</a>.';
     });
   };
 
