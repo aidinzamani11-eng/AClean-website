@@ -49,7 +49,7 @@
 <meta name="twitter:image" content="https://goaclean.com/brand_assets/aclean-og.png"/>
 
 <!-- ── PRELOAD HERO ────────────────────────────────────────────────────── -->
-<link rel="preload" as="image" href="/website pictures/landing-team-bg.webp" fetchpriority="high"/>
+<link rel="preload" as="image" href="/website pictures/aclean-van-hero.webp" media="(max-width: 768px)" fetchpriority="high"/>
 
 <!-- ── FONTS ──────────────────────────────────────────────────────────── -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -515,6 +515,9 @@
     background: rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.25); color: #fff;
     backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); transition: transform .2s ease, border-color .2s ease;
   }
+  /* Phones: the van photo, shown whole at the top of the hero (scaled to the screen width so every
+   * phone sees the same framing), with the headline starting over the pavement below the van. */
+  .hero-photo { display: none; }
   .hero-video-toggle svg { width: 16px; height: 16px; fill: currentColor; }
   .hero-video-toggle .i-play { display: none; }
   .hero-video-toggle[aria-pressed="true"] .i-play { display: block; }
@@ -531,6 +534,13 @@
         linear-gradient(to bottom, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.35) 30%, rgba(0,0,0,0.45) 65%, rgba(0,0,0,0.6) 100%);
     }
     .hero-video-toggle { top: calc(100svh - 64px); bottom: auto; left: auto; right: 16px; }
+    .hero-video, .hero-video-toggle { display: none !important; }
+    .hero-photo { display: block; position: absolute; top: 0; left: 0; width: 100%; height: auto; aspect-ratio: 774 / 1032; z-index: 0; }
+    .hero--video .hero-bg {
+      height: calc(100vw * 1032 / 774);
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 62%, rgba(13,13,13,0.85) 84%, var(--charcoal) 100%);
+    }
   }
   /* Cinematic grid lines */
   .hero-grid {
@@ -2049,7 +2059,7 @@
     /* Wider side gutters so nothing presses against the screen edge */
     nav { padding: 0 24px; }
     .section-inner { padding: 0 24px; }
-    .hero-content { padding: 56px 24px 72px; gap: 56px; }
+    .hero-content { padding: calc(100vw * 1032 / 774 * 0.74 - 116px) 24px 72px; gap: 56px; }
     .hero-sub { margin: 24px 0 40px; font-size: 1.02rem; }
     .hero-actions { flex-direction: column; align-items: stretch; gap: 12px; margin-bottom: 40px; }
     .hero-actions a { justify-content: center; text-align: center; }
@@ -2298,6 +2308,7 @@
 <!-- HERO -->
 <section class="hero hero--video" id="home">
   <video class="hero-video" id="hero-video" muted loop playsinline autoplay preload="metadata" poster="/website pictures/video/aclean-at-work-poster.jpg" aria-hidden="true" tabindex="-1"></video>
+  <img class="hero-photo" src="/website pictures/aclean-van-hero.webp" width="774" height="1032" alt="AClean van parked outside a commercial building" fetchpriority="high" decoding="async"/>
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
   <div class="hero-glow"></div>
@@ -2321,9 +2332,8 @@
       if (!v || !btn) return;
       var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       function setBtn(paused) { btn.setAttribute('aria-pressed', String(paused)); btn.setAttribute('aria-label', paused ? 'Play background video' : 'Pause background video'); }
-      v.src = window.matchMedia('(max-width: 768px)').matches
-        ? '/website pictures/video/aclean-at-work-480.mp4'
-        : '/website pictures/video/aclean-at-work-720.mp4';
+      if (window.matchMedia('(max-width: 768px)').matches) { v.removeAttribute('autoplay'); v.removeAttribute('poster'); return; }
+      v.src = '/website pictures/video/aclean-at-work-720.mp4';
       if (reduced) { v.removeAttribute('autoplay'); setBtn(true); } else { v.play().catch(function () {}); }
       btn.addEventListener('click', function () {
         if (v.paused) { v.play().catch(function () {}); setBtn(false); } else { v.pause(); setBtn(true); }
