@@ -468,7 +468,7 @@
   .nav-phone {
     color: var(--lime);
     font-weight: 700;
-    font-size: 0.88rem;
+    font-size: 1.05rem;
     letter-spacing: 0.04em;
     text-decoration: none;
     font-family: 'Inter', sans-serif;
@@ -1970,7 +1970,9 @@
     nav { top:28px; padding: 0 20px; }
     .nav-links { display: none; }
     .mobile-menu-btn { display: flex; }
-    .nav-phone { font-size: 0.72rem; letter-spacing: 0.02em; white-space: nowrap; }
+    .nav-phone { font-size: clamp(0.95rem, 4.3vw, 1.15rem); letter-spacing: 0.01em; white-space: nowrap; }
+    @media (max-width: 380px) { .nav-phone { font-size: 0.875rem; letter-spacing: 0; } }
+    @media (max-width: 340px) { .nav-phone { font-size: 0.78rem; } }
     .hero-content { grid-template-columns: 1fr; gap: 40px; padding: 60px 20px; }
     .hero-visual { display: flex; flex-direction: column; }
     .hero-bg {
@@ -2232,6 +2234,50 @@
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <link rel="stylesheet" href="/glow.css"/>
+<style>
+/* Clean-up pass (2026-12-26): solid buttons with no glow, sentence-case labels,
+   one-colour headlines, calm lighting banner. Loaded last on purpose. */
+.btn-primary, .qf-submit, .svc-feature .svc-cta, .plan-card.popular .plan-cta, .popular-badge {
+  background: var(--green) !important; color: #000; box-shadow: none !important; }
+.btn-primary::after, .qf-submit::after { display: none; }
+.btn-primary { border-radius: 8px; }
+.btn-primary:hover, .qf-submit:hover, .svc-feature:hover .svc-cta, .plan-card.popular .plan-cta:hover {
+  background: var(--lime) !important; box-shadow: none !important; transform: translateY(-1px); }
+.btn-primary:active, .qf-submit:active { transform: translateY(0); background: var(--green) !important; }
+.btn-primary:focus-visible, .qf-submit:focus-visible, .btn-outline:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.btn-outline, .hero-call { border-radius: 8px; }
+.ba-handle-knob { background: var(--green) !important; box-shadow: 0 2px 8px rgba(0,0,0,0.5) !important; }
+
+.btn-primary, .btn-outline, .nav-links a, .hero-eyebrow, .hero-badge, .section-label, .stats-label,
+.svc-cta, .svc-feature-badge, .ba-watermark, .ba-corner-label, .review-service, .comm-icon-label,
+.popular-badge, .plan-freq, .plan-save, .plan-cta, .ig-hover-overlay, .ig-follow-btn, .footer-col-title,
+.area-prov, .area-tag, .area-cta-link, .qf-eyebrow, .qf-field label, .qf-section-label, .qf-submit,
+.trust-item, .hero-left .hero-badges li, .hero-left .hero-eyebrow {
+  text-transform: none !important; letter-spacing: 0.01em !important; }
+.btn-primary, .qf-submit { font-size: 1rem; }
+.nav-links a { font-size: 0.92rem; }
+.hero-eyebrow, .hero-left .hero-eyebrow, .section-label { font-size: 0.95rem; }
+.hero-left .hero-badges li, .trust-item, .stats-label { font-size: 0.85rem; }
+.qf-field label, .qf-section-label, .qf-eyebrow { font-size: 0.8rem; }
+.area-tag, .comm-icon-label, .area-prov, .area-cta-link, .ba-corner-label, .svc-feature-badge,
+.popular-badge, .plan-freq, .plan-save, .review-service { font-size: 0.78rem; }
+.footer-col-title { font-size: 0.9rem; }
+/* labels that used the display font only work in capitals; give them the body font now they're sentence case */
+.plan-freq, .plan-save, .ba-corner-label, .review-service, .area-tag, .comm-icon-label, .popular-badge, .stats-label,
+.svc-feature-badge, .area-prov, .area-cta-link, .qf-eyebrow, .qf-section-label, .footer-col-title {
+  font-family: 'Montserrat', sans-serif !important; font-weight: 700; }
+.plan-freq { font-size: 1.05rem !important; color: #fff; }
+.plan-card.popular .plan-freq { color: var(--lime); }
+.plan-save { font-size: 0.85rem !important; }
+
+.hero-headline .line2 { color: #fff; }
+.svc-card.svc-feature { box-shadow: 0 0 0 1px rgba(255,255,255,0.12), 0 24px 60px -24px rgba(0,0,0,0.8) !important; }
+.svc-feature .svc-overlay, .svc-feature:hover .svc-overlay {
+  background: linear-gradient(90deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 40%, rgba(0,0,0,0.15) 75%, rgba(0,0,0,0.05) 100%); }
+.led-slideshow { background: #000 !important; }
+.led-slide { animation: none !important; opacity: 1 !important; }
+.svc-feature-badge { background: transparent; border: 0; padding: 0; color: var(--lime); }
+</style>
 <style>.nav-led-btn{display:inline-block;padding:8px 18px;border-radius:50px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.16);white-space:nowrap;box-shadow:0 0 18px rgba(141,255,79,0.18);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;}.nav-led-btn:hover{transform:translateY(-1px);border-color:rgba(141,255,79,0.55);box-shadow:0 0 30px rgba(141,255,79,0.45);}.nav-led-txt{display:inline-block;background:linear-gradient(90deg,#ff3b3b,#ff9e2c,#ffe14d,#4CBB17,#2ca3ff,#a24bff,#ff3b3b);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:navRGB 7s linear infinite;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;font-size:0.76rem;font-family:'Inter',sans-serif;}@keyframes navRGB{to{background-position:300% 0;}}</style>
 </head>
 <body>
@@ -2344,8 +2390,8 @@
     <div class="hero-left">
       <p class="hero-eyebrow">Chilliwack &amp; Fraser Valley exterior cleaning</p>
       <h1 class="hero-headline">
-        Dirty windows?<br/>
-        <span class="green">We can fix that.</span>
+        Dirty house?<br/>
+        <span class="line2">We can fix that.</span>
       </h1>
       <p class="hero-sub">Windows, gutters, roofs and siding, cleaned by a local crew that shows up on time and leaves your place looking its best.</p>
       <div class="hero-actions">
@@ -2490,7 +2536,7 @@
   <div class="section-inner">
     <div class="fade-up">
       <div class="section-label">What We Do</div>
-      <h2 class="section-title">Our <span style="color:var(--green);">Services</span></h2>
+      <h2 class="section-title">Our Services</h2>
       <p class="section-desc">Professional exterior cleaning for homes and businesses across the Fraser Valley — every job done right, on time, fully insured.</p>
     </div>
     <div class="svc-grid">
@@ -2513,7 +2559,7 @@
         </div>
       </a>
       <a href="/services/screen-cleaning/" class="svc-card fade-up">
-        <div class="svc-bg" style="background-image:url('/website pictures/screen cleaning.webp');background-size:cover;background-position:center;"></div>
+        <div class="svc-bg" style="background-image:url('/website pictures/screen cleaning job-800.webp');background-size:cover;background-position:28% center;"></div>
         <div class="svc-overlay"></div>
         <div class="svc-content">
           <div class="svc-name">Screen Cleaning</div>
@@ -2540,7 +2586,7 @@
         </div>
       </a>
       <a href="/services/gutter-cleaning/" class="svc-card fade-up">
-        <div class="svc-bg" style="background-image:url('/website pictures/DIY-Gutter-Cleaning-Tools-2.jpg');background-size:cover;background-position:center;"></div>
+        <div class="svc-bg" style="background-image:url('/website pictures/gutter cleaning job-800.webp');background-size:cover;background-position:64% center;"></div>
         <div class="svc-overlay"></div>
         <div class="svc-content">
           <div class="svc-name">Gutter Cleaning</div>
@@ -2577,18 +2623,14 @@
       </a>
       <a href="/services/permanent-led-lighting/" class="svc-card svc-feature fade-up">
         <div class="svc-bg led-slideshow">
-          <div class="led-slide" style="background-image:url('/website pictures/Permanent led light %231.avif');background-size:cover;background-position:center;"></div>
-          <div class="led-slide" style="background-image:url('/website pictures/Permanent LED light %232.avif');background-size:cover;background-position:center;"></div>
-          <div class="led-slide" style="background-image:url('/website pictures/Permanent led light %233.avif');background-size:cover;background-position:center;"></div>
-          <div class="led-slide" style="background-image:url('/website pictures/Permanent LED light %234.avif');background-size:cover;background-position:center;"></div>
-          <div class="led-slide" style="background-image:url('/website pictures/Permanent led light %235.avif');background-size:cover;background-position:center;"></div>
+          <div class="led-slide" style="background-image:url('/website pictures/permanent led light cold white.webp');background-size:cover;background-position:center 40%;"></div>
         </div>
         <div class="svc-overlay"></div>
         <div class="svc-content">
-          <div class="svc-feature-badge"><span class="pulse-dot"></span>By Our Sister Company</div>
+          <div class="svc-feature-badge">By our sister company</div>
           <div class="svc-name">Permanent Lighting by Z Lighting</div>
           <div class="svc-desc">Architectural LED systems installed once, controlled forever. 16M+ colors, app-controlled, and holiday-ready year-round, installed by our sister company Z Lighting.</div>
-          <div class="svc-cta">See Permanent Lighting →</div>
+          <div class="svc-cta">See permanent lighting</div>
         </div>
       </a>
     </div>
@@ -2600,7 +2642,7 @@
   <div class="section-inner">
     <div class="fade-up" style="text-align:center;max-width:640px;margin:0 auto;">
       <div class="section-label" style="justify-content:center;">Maintenance Plans</div>
-      <h2 class="section-title">Set It &amp; <span style="color:var(--green);">Forget It.</span></h2>
+      <h2 class="section-title">Set It &amp; Forget It.</h2>
       <p class="section-desc" style="max-width:100%;margin:0 auto;">Pick a cadence — we handle the rest. The more often we clean, the more you save.</p>
     </div>
     <div class="plans-grid">
@@ -2650,7 +2692,7 @@
     <div class="fade-up" style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:20px;margin-bottom:56px;">
       <div>
         <div class="section-label">Reviews</div>
-        <h2 class="section-title">See What Your<br/><span style="color:var(--green);">Neighbours</span> Are Saying</h2>
+        <h2 class="section-title">See What Your<br/>Neighbours Are Saying</h2>
       </div>
       <div style="text-align:right;">
         <div style="display:flex;align-items:center;gap:8px;justify-content:flex-end;margin-bottom:6px;">
@@ -2672,7 +2714,7 @@
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="margin-right:4px;flex-shrink:0;"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
         Instagram
       </div>
-      <h2 class="section-title">Follow <span style="color:var(--green);">Along</span></h2>
+      <h2 class="section-title">Follow Along</h2>
       <p class="section-desc" style="max-width:100%;margin:12px auto 0;">Behind the scenes, before &amp; afters, and real results from Fraser Valley properties. See what we've been up to.</p>
     </div>
     <div class="ig-widget-wrap fade-up">
@@ -2698,7 +2740,7 @@
   <div class="section-inner">
     <div class="fade-up">
       <div class="section-label">Real Results</div>
-      <h2 class="section-title">Before <span style="color:var(--green);">&</span> After</h2>
+      <h2 class="section-title">Before & After</h2>
       <p class="section-desc">See the difference professional-grade cleaning makes. Drag the slider to reveal the transformation.</p>
     </div>
     <div class="ba-grid">
@@ -2810,7 +2852,7 @@
   <div class="section-inner">
     <div class="fade-up" style="text-align:center;max-width:580px;margin:0 auto 0;">
       <div class="section-label" style="justify-content:center;">How It Works</div>
-      <h2 class="section-title">Simple <span style="color:var(--green);">4-Step</span> Process</h2>
+      <h2 class="section-title">Simple 4-Step Process</h2>
       <p class="section-desc" style="max-width:100%;margin:12px auto 0;">From first contact to spotless results — here's exactly what to expect when you book with AClean.</p>
     </div>
     <div class="process-steps">
@@ -2843,7 +2885,7 @@
   <div class="section-inner">
     <div class="fade-up" style="max-width:640px;">
       <div class="section-label">Coverage Map</div>
-      <h2 class="section-title">Areas We <span style="color:var(--green);">Serve</span></h2>
+      <h2 class="section-title">Areas We Serve</h2>
       <p class="section-desc">Based in Chilliwack and serving the entire Fraser Valley — Hope, Agassiz, Rosedale, Abbotsford, and beyond. Same crew, same standards, every city.</p>
     </div>
     <div class="areas-grid">
@@ -2928,7 +2970,7 @@
   <div class="section-inner">
     <div class="fade-up" style="text-align:center;max-width:640px;margin:0 auto;">
       <div class="section-label" style="justify-content:center;">Common Questions</div>
-      <h2 class="section-title">Frequently Asked <span style="color:var(--green);">Questions</span></h2>
+      <h2 class="section-title">Frequently Asked Questions</h2>
       <p class="section-desc" style="max-width:100%;margin:12px auto 0;">Everything you need to know before booking your first service.</p>
     </div>
     <div class="faq-list fade-up" style="transition-delay:0.1s;">
@@ -3027,7 +3069,7 @@
         <div class="section-label" style="margin-bottom:20px;">Ready To Start?</div>
         <h2 class="cta-title" style="text-align:left;margin-bottom:20px;">
           Get Your<br/>
-          <span class="green-glow">Free Quote</span><br/>
+          Free Quote<br/>
           Today
         </h2>
         <p style="font-size:1rem;color:rgba(255,255,255,0.55);line-height:1.7;margin-bottom:32px;">Join hundreds of Fraser Valley homeowners and businesses who trust AClean for premium exterior cleaning. We respond within 2 hours.</p>
@@ -3189,7 +3231,7 @@
           </ul>
         </address>
         <div style="margin-top:24px;">
-          <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:12px;font-family:'Inter',sans-serif;">Certifications</div>
+          <div style="font-size:0.7rem;font-weight:700;color:rgba(255,255,255,0.5);margin-bottom:12px;font-family:'Inter',sans-serif;">Certifications</div>
           <div style="display:flex;flex-direction:column;gap:8px;">
             <div class="hero-badge" style="font-size:0.72rem;"><span class="icon">🛡</span>Fully Insured</div>
             <div class="hero-badge" style="font-size:0.72rem;"><span class="icon">✅</span>WorkSafeBC</div>
