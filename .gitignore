@@ -2,4 +2,3 @@ node_modules/
 temporary screenshots/
 *.mjs
 package*.json
-!build.mjs
