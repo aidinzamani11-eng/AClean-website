@@ -1,0 +1,34 @@
+# Dev tooling and notes (not part of the live site)
+docs/
+partials/
+build.mjs
+*.mjs
+CLAUDE.md
+skills-lock.json
+temporary screenshots/
+.claude/
+.agents/
+
+# Unreferenced originals (kept in the repo, not deployed)
+Website video .MOV
+hero image.png
+www.goaclean.com_contact-us.png
+website pictures/*.png
+website pictures/*.JPG
+website pictures/*.jpeg
+website pictures/Screenshot *
+website pictures/DIY-Gutter-Cleaning-Tools-2.jpg
+website pictures/landing-bg.jpg
+website pictures/landing-team-bg.jpg
+website pictures/landing-team-bg-phone.webp
+website pictures/window-cleaning-hero.jpg
+website pictures/window-cleaning-hero-wide.jpg
+website pictures/phone size hero pic.webp
+website pictures/*-gallery-*.avif
+website pictures/Left Side of House.avif
+website pictures/right side of house.avif
+website pictures/back of home.avif
+website pictures/side of house lights.webp
+website pictures/small.avif
+website pictures/Permanent LED light #2.avif
+website pictures/video/*.mp4

@@ -8,11 +8,14 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import crypto from 'crypto';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const read = (p) => fs.readFileSync(path.join(root, p), 'utf8').replace(/\r\n/g, '\n').trimEnd();
+const hash = (p) => crypto.createHash('sha1').update(fs.readFileSync(path.join(root, p))).digest('hex').slice(0, 8);
 const partials = {
-  head: read('partials/head.html'),
+  // Asset URLs carry a content hash so year-long caching never serves stale files.
+  head: read('partials/head.html').replace('{{css}}', hash('css/site.css')).replace('{{js}}', hash('js/site.js')),
   header: read('partials/header.html'),
   footer: read('partials/footer.html'),
   'quote-form': read('partials/quote-form.html'),

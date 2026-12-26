@@ -81,17 +81,8 @@
   });
 
   /* ---------- video facades (VSL + hero) ---------- */
-  // A facade marked data-vsl-pending stays a plain photo until its video file exists,
-  // so the page never shows a play button that leads nowhere.
-  document.querySelectorAll('[data-vsl][data-vsl-pending]').forEach(function (btn) {
-    fetch(btn.getAttribute('data-vsl'), { method: 'HEAD' }).then(function (r) {
-      var type = r.headers.get('content-type') || '';
-      if (!r.ok || type.indexOf('video') !== 0) return;
-      btn.removeAttribute('data-vsl-pending');
-      btn.disabled = false;
-      var play = btn.querySelector('.vsl-play'); if (play) play.hidden = false;
-    }).catch(function () {});
-  });
+  // A facade marked data-vsl-pending stays a plain photo until its video is added;
+  // remove data-vsl-pending and disabled (and the hidden on .vsl-play) to switch it on.
   document.querySelectorAll('[data-vsl]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       if (btn.classList.contains('playing') || btn.hasAttribute('data-vsl-pending')) return;

@@ -3,12 +3,13 @@
 <meta name="theme-color" content="#000000"/>
 <link rel="preload" href="/fonts/montserrat-latin-var.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin/>
-<link rel="stylesheet" href="/css/site.css?v=1"/>
+<link rel="stylesheet" href="/css/site.css?v={{css}}"/>
 <link rel="icon" type="image/png" sizes="48x48" href="/brand_assets/aclean-favicon-48.png"/>
 <link rel="icon" type="image/png" sizes="192x192" href="/brand_assets/aclean-icon.png"/>
 <link rel="apple-touch-icon" href="/brand_assets/aclean-apple-touch-icon.png"/>
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17440107935"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-17440107935');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-17440107935');
+/* Google Ads loads after the page is ready; queued events (incl. conversions) still send. */
+addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=AW-17440107935';document.head.appendChild(s);},1200);});</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
-<script defer src="/js/site.js?v=1"></script>
+<script defer src="/js/site.js?v={{js}}"></script>
