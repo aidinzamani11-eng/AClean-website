@@ -89,6 +89,8 @@ async function sendToRotor(data, name) {
     priority: 'medium',
     tags: ['website'].concat(Array.isArray(data.tags) ? data.tags : []),
     notes: [
+      data.property && `Property: ${data.property}`,
+      data.frequency && `Frequency: ${data.frequency}`,
       data.home_size && `Home: ${data.home_size}`,
       data.services && `Services: ${data.services}`,
       data.areas && `Areas: ${data.areas}`,
