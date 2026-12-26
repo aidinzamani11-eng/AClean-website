@@ -259,7 +259,7 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   /* Offset in-page anchor jumps so the fixed ticker+navbar don't cover the heading */
-  #services, #reviews, #areas { scroll-margin-top: 120px; }
+  #services, #reviews, #areas, #hero-quote { scroll-margin-top: 120px; }
   body {
     background: var(--charcoal);
     color: #fff;
@@ -2270,7 +2270,35 @@
 .plan-card.popular .plan-freq { color: var(--lime); }
 .plan-save { font-size: 0.85rem !important; }
 
-.hero-headline .line2 { color: #fff; }
+.hero-headline .line2 { color: var(--green); }
+
+/* Header call button */
+.nav-call { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 999px;
+  background: var(--green); color: #000; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1rem;
+  text-decoration: none; white-space: nowrap; transition: transform .2s ease, background-color .2s ease; }
+.nav-call-icon { width: 18px; height: 18px; fill: currentColor; flex-shrink: 0; }
+.nav-call-short { display: none; }
+.nav-call:hover { background: var(--lime); transform: translateY(-1px); }
+.nav-call:active { transform: translateY(0); background: var(--green); }
+.nav-call:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media (max-width: 768px) {
+  .nav-cta { margin-left: auto; margin-right: 12px; }
+  .nav-call { padding: 9px 18px; font-size: 0.95rem; }
+  .nav-call-short { display: inline; }
+  .nav-call-long { display: none; }
+}
+
+/* Google rating badge above the headline */
+.hero-gbadge { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; margin-bottom: 20px;
+  border-radius: 999px; background: rgba(0,0,0,0.55); border: 1px solid rgba(255,255,255,0.16);
+  color: rgba(255,255,255,0.9); font-family: 'Montserrat', sans-serif; font-size: 0.95rem; font-weight: 500;
+  text-decoration: none; transition: transform .2s ease, border-color .2s ease; }
+.hero-gbadge .hero-stars { font-size: 1.05rem; letter-spacing: 1px; }
+.hero-gbadge-g { width: 18px; height: 18px; flex-shrink: 0; }
+.hero-gbadge:hover { border-color: rgba(255,255,255,0.4); transform: translateY(-1px); }
+.hero-gbadge:active { transform: translateY(0); }
+.hero-gbadge:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .nav-call, .hero-gbadge { transition: none; } }
 .svc-card.svc-feature { box-shadow: 0 0 0 1px rgba(255,255,255,0.12), 0 24px 60px -24px rgba(0,0,0,0.8) !important; }
 .svc-feature .svc-overlay, .svc-feature:hover .svc-overlay {
   background: linear-gradient(90deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 40%, rgba(0,0,0,0.15) 75%, rgba(0,0,0,0.05) 100%); }
@@ -2344,7 +2372,7 @@
     <a href="/contact/">Contact</a>
   </div>
   <div class="nav-cta">
-    <a href="tel:+12364731857" class="nav-phone">📞 (236) 473-1857</a>
+    <a href="tel:+12364731857" class="nav-call" aria-label="Call AClean at (236) 473-1857"><svg class="nav-call-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span class="nav-call-short">Call us</span><span class="nav-call-long">(236) 473-1857</span></a>
   </div>
   <button class="mobile-menu-btn" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -2388,18 +2416,14 @@
   </script>
   <div class="hero-content">
     <div class="hero-left">
-      <p class="hero-eyebrow">Chilliwack &amp; Fraser Valley exterior cleaning</p>
+      <a class="hero-gbadge" href="https://share.google/wl6HpDg1QWoLWawkA" target="_blank" rel="noopener" aria-label="Rated 5.0 stars on Google, see our Google reviews (opens in a new tab)"><span class="hero-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>5.0 stars on Google</span><svg class="hero-gbadge-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A12 12 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></a>
       <h1 class="hero-headline">
         Dirty house?<br/>
         <span class="line2">We can fix that.</span>
       </h1>
       <p class="hero-sub">Windows, gutters, roofs and siding, cleaned by a local crew that shows up on time and leaves your place looking its best.</p>
       <div class="hero-actions">
-        <a href="tel:+12364731857" class="btn-primary hero-call">Call (236) 473-1857</a>
-        <a href="#reviews" class="hero-rating" aria-label="Rated 5.0 from 200+ Google reviews, read reviews">
-          <span class="hero-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          <strong>5.0</strong><span>200+ Google reviews</span>
-        </a>
+        <a href="#hero-quote" class="btn-primary hero-call" data-quote-jump>Get your quote</a>
       </div>
       <ul class="hero-badges">
         <li>Fully insured</li>
@@ -2407,7 +2431,7 @@
         <li>Replies within 2 hours</li>
       </ul>
     </div>
-    <div class="hero-visual">
+    <div class="hero-visual" id="hero-quote">
       <div class="quote-form-card qf-light fade-up" style="transition-delay:0.15s;">
         <div class="qf-header">
           <div class="qf-title">Get your free quote</div>
@@ -3614,6 +3638,18 @@
       navLinks.classList.remove('open');
     });
   });
+</script>
+<script>
+document.querySelectorAll('[data-quote-jump]').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    var box = document.getElementById('hero-quote'); if (!box) return;
+    e.preventDefault();
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    box.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    var f = box.querySelector('input:not([type=hidden]):not([tabindex="-1"])');
+    if (f) setTimeout(function () { f.focus({ preventScroll: true }); }, reduce ? 0 : 500);
+  });
+});
 </script>
 </body>
 </html>
