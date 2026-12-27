@@ -96,7 +96,7 @@
             "name": "Do you clean cottages and vacation properties at Cultus Lake?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, cottage and vacation property cleaning is one of our most popular services in the Cultus Lake area. We offer flexible scheduling — including pre-season and post-season visits — so your property is ready when you arrive and protected when you leave. We handle window cleaning, deck pressure washing, gutter clearing, and full soft washing."
+              "text": "Yes, cottage and vacation property cleaning is one of our most popular services in the Cultus Lake area. We offer flexible scheduling, including pre-season and post-season visits, so your property is ready when you arrive and protected when you leave. We handle window cleaning, deck pressure washing, gutter clearing, and full soft washing."
             }
           },
           {
@@ -104,7 +104,7 @@
             "name": "How often should a cottage or seasonal home be cleaned?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For seasonal properties at Cultus Lake, we recommend at minimum an annual clean — ideally in spring before you open the cottage for the season. Properties that sit unoccupied through winter accumulate significant moss, algae, and debris. A spring soft wash, window clean, and gutter clear brings everything back to a great condition quickly."
+              "text": "For seasonal properties at Cultus Lake, we recommend at minimum an annual clean, ideally in spring before you open the cottage for the season. Properties that sit unoccupied through winter accumulate significant moss, algae, and debris. A spring soft wash, window clean, and gutter clear brings everything back to a great condition quickly."
             }
           },
           {
@@ -112,7 +112,7 @@
             "name": "Can you handle moss and algae from the lakeside environment?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Absolutely. Cultus Lake's shaded, high-humidity environment promotes rapid moss and algae growth on roofs, siding, decks, and docks. Our soft washing service uses a biodegradable bio-treatment that kills organisms at the root — providing results that last significantly longer than pressure washing alone and are safe for the surrounding environment."
+              "text": "Absolutely. Cultus Lake's shaded, high-humidity environment promotes rapid moss and algae growth on roofs, siding, decks, and docks. Our soft washing service uses a biodegradable bio-treatment that kills organisms at the root, providing results that last significantly longer than pressure washing alone and are safe for the surrounding environment."
             }
           },
           {
@@ -120,7 +120,7 @@
             "name": "Do you offer seasonal opening/closing cleaning packages?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Our seasonal packages for Cultus Lake properties combine the most important services — window cleaning, soft washing or pressure washing, and gutter cleaning — into a single discounted visit. We offer both spring opening packages and fall closing packages to keep your property in top condition year-round."
+              "text": "Yes. Our seasonal packages for Cultus Lake properties combine the most important services: window cleaning, soft washing or pressure washing, and gutter cleaning, into a single discounted visit. We offer both spring opening packages and fall closing packages to keep your property in top condition year-round."
             }
           }
         ]
@@ -270,28 +270,48 @@
 @keyframes navRGB{to{background-position:300% 0;}}
 @media (max-width: 768px){ .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: rgba(10,10,10,0.97); padding: 20px; gap: 20px; border-top: 1px solid rgba(255,255,255,0.08); } }
 </style>
+<style>
+/* Clean-up pass: matches the homepage. Line icons, solid buttons, one-colour headings, sentence-case labels. */
+html{font-synthesis-weight:none}
+.ic{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.2em;flex-shrink:0;color:var(--green)}
+.btn-primary .ic,.btn-outline .ic,.nav-phone .ic,.cta-phone .ic,.nav-call .ic{color:inherit}
+.stars-row{color:#FFC83D;letter-spacing:2px}
+.btn-primary{background:var(--green)!important;color:#000;box-shadow:none!important;border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.btn-primary::after{display:none}
+.btn-primary:hover{background:var(--lime)!important;box-shadow:none!important;transform:translateY(-1px)}
+.btn-primary:active{background:var(--green)!important;transform:none}
+.btn-primary:focus-visible,.btn-outline:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-outline{border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.nav-links a{text-transform:none;letter-spacing:.01em;font-size:.92rem}
+.trust-item,.stats-label,.hero-badge,.hero-eyebrow,.ba-corner-label,.footer-col-title{text-transform:none;letter-spacing:.01em;font-size:.85rem}
+.hero-eyebrow .dot{animation:none}
+.ba-handle-knob{background:var(--green)!important;box-shadow:0 2px 8px rgba(0,0,0,.5)!important}
+.ba-single{grid-template-columns:minmax(0,760px)!important}
+.benefits-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.benefits-visual::before{display:none}
+</style>
 </head>
 <body>
 
 <!-- TRUST TICKER -->
 <div class="trust-ticker" aria-hidden="true">
   <div class="trust-track">
-    <span class="trust-item"><span class="ti">✅</span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🛡️</span>Fully Insured — $5M</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">📍</span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⭐</span>5-Star Rated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">💬</span>Free Quotes — Fast Response</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🏔️</span>Fraser Valley Based</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🔒</span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⚡</span>Same-Week Booking</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">✅</span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🛡️</span>Fully Insured — $5M</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">📍</span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⭐</span>5-Star Rated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">💬</span>Free Quotes — Fast Response</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🏔️</span>Fraser Valley Based</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🔒</span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⚡</span>Same-Week Booking</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></span>Fraser Valley Based</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lock"/></svg></span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></span>Fraser Valley Based</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lock"/></svg></span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">◆</span>
   </div>
 </div>
 
@@ -304,33 +324,33 @@
     <div class="nav-dropdown">
       <a href="/services/">Services</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/window-cleaning/"><span class="ddicon">🪟</span>Window Cleaning</a>
-        <a href="/services/exterior-window-cleaning/"><span class="ddicon">🪟</span>Exterior Window Cleaning</a>
-        <a href="/services/interior-window-cleaning/"><span class="ddicon">🏠</span>Interior Window Cleaning</a>
-        <a href="/services/screen-cleaning/"><span class="ddicon">🔲</span>Screen Cleaning</a>
-        <a href="/services/track-detailing/"><span class="ddicon">🔧</span>Track Detailing</a>
-        <a href="/services/solar-panel-cleaning/"><span class="ddicon">☀️</span>Solar Panel Cleaning</a>
+        <a href="/services/window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Window Cleaning</a>
+        <a href="/services/exterior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Exterior Window Cleaning</a>
+        <a href="/services/interior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Interior Window Cleaning</a>
+        <a href="/services/screen-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#grid-2x2"/></svg></span>Screen Cleaning</a>
+        <a href="/services/track-detailing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#wrench"/></svg></span>Track Detailing</a>
+        <a href="/services/solar-panel-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#sun"/></svg></span>Solar Panel Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/gutter-cleaning/"><span class="ddicon">🍃</span>Gutter Cleaning</a>
-        <a href="/services/roof-washing/"><span class="ddicon">🏠</span>Roof Washing</a>
-        <a href="/services/house-washing/"><span class="ddicon">🏡</span>House Washing</a>
-        <a href="/services/soft-washing/"><span class="ddicon">🌊</span>Soft Washing</a>
-        <a href="/services/pressure-washing/"><span class="ddicon">⚡</span>Pressure Washing</a>
+        <a href="/services/gutter-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>Gutter Cleaning</a>
+        <a href="/services/roof-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Roof Washing</a>
+        <a href="/services/house-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>House Washing</a>
+        <a href="/services/soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>Soft Washing</a>
+        <a href="/services/pressure-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Pressure Washing</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/permanent-led-lighting/"><span class="ddicon">💡</span>Permanent LED Lighting</a>
+        <a href="/services/permanent-led-lighting/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lightbulb"/></svg></span>Permanent LED Lighting</a>
       </div>
     </div>
     <div class="nav-dropdown">
       <a href="/services/commercial-window-cleaning/">Commercial</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/commercial-window-cleaning/"><span class="ddicon">🪟</span>Commercial Window Cleaning</a>
-        <a href="/services/commercial-power-washing/"><span class="ddicon">⚡</span>Commercial Power Washing</a>
-        <a href="/services/storefront-cleaning/"><span class="ddicon">🏪</span>Storefront Cleaning</a>
-        <a href="/services/building-soft-washing/"><span class="ddicon">🏗️</span>Building Soft Washing</a>
-        <a href="/services/parking-lot-cleaning/"><span class="ddicon">🅿️</span>Parking Lot Cleaning</a>
-        <a href="/services/gas-station-cleaning/"><span class="ddicon">⛽</span>Gas Station Cleaning</a>
+        <a href="/services/commercial-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Commercial Window Cleaning</a>
+        <a href="/services/commercial-power-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Commercial Power Washing</a>
+        <a href="/services/storefront-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#store"/></svg></span>Storefront Cleaning</a>
+        <a href="/services/building-soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building"/></svg></span>Building Soft Washing</a>
+        <a href="/services/parking-lot-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#square-parking"/></svg></span>Parking Lot Cleaning</a>
+        <a href="/services/gas-station-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#fuel"/></svg></span>Gas Station Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon">🏢</span>All Commercial Services</a>
+        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></span>All Commercial Services</a>
       </div>
     </div>
     <a href="/#reviews">Reviews</a>
@@ -338,7 +358,7 @@
     <a href="/contact/">Contact</a>
   </div>
   <div class="nav-cta">
-    <a href="tel:+12364731857" class="nav-phone">📞 (236) 473-1857</a>
+    <a href="tel:+12364731857" class="nav-phone"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> (236) 473-1857</a>
   </div>
   <button class="mobile-menu-btn" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -359,17 +379,17 @@
       <span>Cultus Lake</span>
     </nav>
     <div class="hero-eyebrow"><span class="dot"></span>Serving Cultus Lake, BC</div>
-    <h1 class="area-hero-title">Exterior Cleaning in<br/><span class="green">Cultus Lake, BC</span></h1>
-    <p class="area-hero-sub">Serving Cultus Lake, International Ridge, and the Vedder Mountain area. Specialising in cottage and vacation property cleaning — moss removal, pressure washing, and seasonal prep.</p>
+    <h1 class="area-hero-title">Exterior Cleaning in<br/>Cultus Lake, BC</h1>
+    <p class="area-hero-sub">Serving Cultus Lake, International Ridge, and the Vedder Mountain area. Specialising in cottage and vacation property cleaning: moss removal, pressure washing, and seasonal prep.</p>
     <div class="hero-actions">
-      <a href="tel:+12364731857" class="btn-primary">📞 Call For a Free Quote</a>
+      <a href="tel:+12364731857" class="btn-primary"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> Call For a Free Quote</a>
       <a href="/contact/" class="btn-outline">Book Online</a>
     </div>
     <div class="hero-badges">
-      <div class="hero-badge"><span class="icon">⭐</span>5-Star Rated</div>
-      <div class="hero-badge"><span class="icon">🛡</span>Fully Insured</div>
-      <div class="hero-badge"><span class="icon">✅</span>WorkSafeBC</div>
-      <div class="hero-badge"><span class="icon">⚡</span>Same-Week Booking</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</div>
     </div>
   </div>
 </section>
@@ -378,40 +398,39 @@
 <section class="services-section">
   <div class="section-inner">
     <div class="fade-up">
-      <div class="section-label">Our Services</div>
-      <h2 class="section-title">Services in <span style="color:var(--green)">Cultus Lake</span></h2>
-      <p class="section-desc">Cultus Lake's shaded, high-humidity lakeside environment accelerates moss, algae, and organic buildup on every surface. We specialise in cottage and vacation property care — keeping your retreat looking its best.</p>
+      <h2 class="section-title">Services in Cultus Lake</h2>
+      <p class="section-desc">Cultus Lake's shaded, high-humidity lakeside environment accelerates moss, algae, and organic buildup on every surface. We specialise in cottage and vacation property care, keeping your retreat looking its best.</p>
     </div>
     <div class="services-grid fade-up">
       <a href="/services/window-cleaning/cultus-lake/" class="service-card">
-        <span class="svc-icon">🪟</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>
         <div class="svc-name">Window Cleaning</div>
         <p class="svc-desc">Crystal-clear windows for Cultus Lake cottages and year-round homes. We remove organic film, mineral deposits, and pollen buildup so you can enjoy your lake views without obstruction.</p>
       </a>
       <a href="/services/gutter-cleaning/cultus-lake/" class="service-card">
-        <span class="svc-icon">🍃</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>
         <div class="svc-name">Gutter Cleaning</div>
         <p class="svc-desc">Dense lakeside trees deposit heavy leaf and needle debris into gutters each fall. We clear, flush, and inspect all runs to prevent overflow and protect your cottage through the wet season.</p>
       </a>
       <a href="/services/pressure-washing/" class="service-card">
-        <span class="svc-icon">⚡</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>
         <div class="svc-name">Pressure Washing</div>
-        <p class="svc-desc">Decks, docks, driveways, and patios pressure-washed throughout Cultus Lake. Essential for seasonal opening clean-ups — removing a winter's worth of algae, moss, and organic staining.</p>
+        <p class="svc-desc">Decks, docks, driveways, and patios pressure-washed throughout Cultus Lake. Essential for seasonal opening clean-ups, removing a winter's worth of algae, moss, and organic staining.</p>
       </a>
       <a href="/services/soft-washing/cultus-lake/" class="service-card">
-        <span class="svc-icon">🌊</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>
         <div class="svc-name">Soft Washing</div>
-        <p class="svc-desc">Bio-treatment for Cultus Lake's aggressive lakeside moss and algae. Safe for all exterior surfaces and the surrounding environment — kills organisms at the root for lasting results.</p>
+        <p class="svc-desc">Bio-treatment for Cultus Lake's aggressive lakeside moss and algae. Safe for all exterior surfaces and the surrounding environment, kills organisms at the root for lasting results.</p>
       </a>
       <a href="/services/commercial-window-cleaning/" class="service-card">
-        <span class="svc-icon">🏢</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></span>
         <div class="svc-name">Commercial Cleaning</div>
         <p class="svc-desc">Exterior cleaning for Cultus Lake commercial properties, rental units, and resort facilities. We maintain a clean, welcoming appearance for guests and visitors throughout the season.</p>
       </a>
       <a href="/services/permanent-led-lighting/" class="service-card">
-        <span class="svc-icon">💡</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lightbulb"/></svg></span>
         <div class="svc-name">Permanent LED Lighting</div>
-        <p class="svc-desc">Permanent LED lighting for Cultus Lake homes and cottages. Installed once — no seasonal setup needed. Illuminate your property beautifully for summer evenings and holiday displays.</p>
+        <p class="svc-desc">Permanent LED lighting for Cultus Lake homes and cottages. Installed once, no seasonal setup needed. Illuminate your property beautifully for summer evenings and holiday displays.</p>
       </a>
     </div>
   </div>
@@ -421,8 +440,7 @@
 <section class="neighborhoods-section">
   <div class="section-inner">
     <div class="fade-up">
-      <div class="section-label">Coverage</div>
-      <h2 class="section-title">Neighbourhoods in <span style="color:var(--green)">Cultus Lake</span></h2>
+      <h2 class="section-title">Neighbourhoods in Cultus Lake</h2>
       <p class="section-desc">We cover the full Cultus Lake area including the lake village, surrounding ridges, and the Vedder Mountain corridor.</p>
     </div>
     <div class="neighborhoods-grid fade-up">
@@ -442,8 +460,7 @@
 <section class="faq-section">
   <div class="section-inner">
     <div class="fade-up" style="text-align:center;max-width:640px;margin:0 auto;">
-      <div class="section-label">Common Questions</div>
-      <h2 class="section-title">FAQs — <span style="color:var(--green)">Cultus Lake</span></h2>
+      <h2 class="section-title">Cultus Lake FAQs</h2>
     </div>
     <div class="faq-list fade-up">
       <div class="faq-item">
@@ -452,7 +469,7 @@
           <div class="faq-icon">+</div>
         </button>
         <div class="faq-a">
-          <p>Yes, cottage and vacation property cleaning is one of our most popular services in the Cultus Lake area. We offer flexible scheduling — including pre-season and post-season visits — so your property is ready when you arrive and protected when you leave. We handle window cleaning, deck pressure washing, gutter clearing, and full soft washing.</p>
+          <p>Yes, cottage and vacation property cleaning is one of our most popular services in the Cultus Lake area. We offer flexible scheduling, including pre-season and post-season visits, so your property is ready when you arrive and protected when you leave. We handle window cleaning, deck pressure washing, gutter clearing, and full soft washing.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -461,7 +478,7 @@
           <div class="faq-icon">+</div>
         </button>
         <div class="faq-a">
-          <p>For seasonal properties at Cultus Lake, we recommend at minimum an annual clean — ideally in spring before you open the cottage for the season. Properties that sit unoccupied through winter accumulate significant moss, algae, and debris. A spring soft wash, window clean, and gutter clear brings everything back to a great condition quickly.</p>
+          <p>For seasonal properties at Cultus Lake, we recommend at minimum an annual clean, ideally in spring before you open the cottage for the season. Properties that sit unoccupied through winter accumulate significant moss, algae, and debris. A spring soft wash, window clean, and gutter clear brings everything back to a great condition quickly.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -470,7 +487,7 @@
           <div class="faq-icon">+</div>
         </button>
         <div class="faq-a">
-          <p>Absolutely. Cultus Lake's shaded, high-humidity environment promotes rapid moss and algae growth on roofs, siding, decks, and docks. Our soft washing service uses a biodegradable bio-treatment that kills organisms at the root — providing results that last significantly longer than pressure washing alone and are safe for the surrounding environment.</p>
+          <p>Absolutely. Cultus Lake's shaded, high-humidity environment promotes rapid moss and algae growth on roofs, siding, decks, and docks. Our soft washing service uses a biodegradable bio-treatment that kills organisms at the root, providing results that last significantly longer than pressure washing alone and are safe for the surrounding environment.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -479,7 +496,7 @@
           <div class="faq-icon">+</div>
         </button>
         <div class="faq-a">
-          <p>Yes. Our seasonal packages for Cultus Lake properties combine the most important services — window cleaning, soft washing or pressure washing, and gutter cleaning — into a single discounted visit. We offer both spring opening packages and fall closing packages to keep your property in top condition year-round.</p>
+          <p>Yes. Our seasonal packages for Cultus Lake properties combine the most important services: window cleaning, soft washing or pressure washing, and gutter cleaning, into a single discounted visit. We offer both spring opening packages and fall closing packages to keep your property in top condition year-round.</p>
         </div>
       </div>
     </div>
@@ -491,20 +508,19 @@
 <!-- Nearby Areas -->
 <section style="padding:72px 0;background:var(--charcoal);border-top:1px solid rgba(76,187,23,0.08);">
   <div style="max-width:1200px;margin:0 auto;padding:0 40px;">
-    <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--lime);margin-bottom:12px;font-family:'Inter',sans-serif;">We Also Serve</p>
     <h2 style="font-family:'Anton',sans-serif;font-size:clamp(24px,3vw,38px);letter-spacing:-0.01em;text-transform:uppercase;color:#fff;margin-bottom:32px;">Nearby Service Areas</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;">
       <a href="/areas/chilliwack/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Chilliwack</span>
       </a>      <a href="/areas/hope/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Hope</span>
       </a>      <a href="/areas/agassiz/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Agassiz</span>
       </a>      <a href="/areas/abbotsford/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Abbotsford</span>
       </a>    </div>
   </div>
@@ -513,8 +529,7 @@
   <div class="cta-bg"></div>
   <div class="section-inner">
     <div class="cta-content fade-up">
-      <div class="section-label" style="justify-content:center;margin-bottom:24px;">Ready To Start?</div>
-      <h2 class="cta-title">Serving<br/><span class="green-glow">Cultus Lake</span><br/>Today</h2>
+      <h2 class="cta-title">Serving<br/>Cultus Lake<br/>Today</h2>
       <a href="tel:+12364731857" class="cta-phone">(236) 473-1857</a>
       <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;">
         <a href="tel:+12364731857" class="btn-primary">Call Now</a>

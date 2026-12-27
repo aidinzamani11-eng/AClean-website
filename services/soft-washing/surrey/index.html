@@ -243,23 +243,43 @@
 @keyframes navRGB{to{background-position:300% 0;}}
 @media (max-width: 768px){ .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: rgba(10,10,10,0.97); padding: 20px; gap: 20px; border-top: 1px solid rgba(255,255,255,0.08); } }
 </style>
+<style>
+/* Clean-up pass: matches the homepage. Line icons, solid buttons, one-colour headings, sentence-case labels. */
+html{font-synthesis-weight:none}
+.ic{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.2em;flex-shrink:0;color:var(--green)}
+.btn-primary .ic,.btn-outline .ic,.nav-phone .ic,.cta-phone .ic,.nav-call .ic{color:inherit}
+.stars-row{color:#FFC83D;letter-spacing:2px}
+.btn-primary{background:var(--green)!important;color:#000;box-shadow:none!important;border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.btn-primary::after{display:none}
+.btn-primary:hover{background:var(--lime)!important;box-shadow:none!important;transform:translateY(-1px)}
+.btn-primary:active{background:var(--green)!important;transform:none}
+.btn-primary:focus-visible,.btn-outline:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-outline{border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.nav-links a{text-transform:none;letter-spacing:.01em;font-size:.92rem}
+.trust-item,.stats-label,.hero-badge,.hero-eyebrow,.ba-corner-label,.footer-col-title{text-transform:none;letter-spacing:.01em;font-size:.85rem}
+.hero-eyebrow .dot{animation:none}
+.ba-handle-knob{background:var(--green)!important;box-shadow:0 2px 8px rgba(0,0,0,.5)!important}
+.ba-single{grid-template-columns:minmax(0,760px)!important}
+.benefits-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.benefits-visual::before{display:none}
+</style>
 </head>
 <body>
 
 <div class="trust-ticker" aria-hidden="true">
   <div class="trust-track">
-    <span class="trust-item"><span class="ti">✅</span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🛡️</span>Fully Insured — $5M</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">📍</span>Serving Surrey BC</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⭐</span>5-Star Rated — 200+ Reviews</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">💬</span>Free Quotes — Fast Response</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⚡</span>Same-Week Booking</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">✅</span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🛡️</span>Fully Insured — $5M</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">📍</span>Serving Surrey BC</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⭐</span>5-Star Rated — 200+ Reviews</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">💬</span>Free Quotes — Fast Response</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⚡</span>Same-Week Booking</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Serving Surrey BC</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated, 200+ Reviews</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Serving Surrey BC</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated, 200+ Reviews</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">◆</span>
   </div>
 </div>
 
@@ -271,33 +291,33 @@
     <div class="nav-dropdown">
       <a href="/services/">Services</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/window-cleaning/"><span class="ddicon">🪟</span>Window Cleaning</a>
-        <a href="/services/exterior-window-cleaning/"><span class="ddicon">🪟</span>Exterior Window Cleaning</a>
-        <a href="/services/interior-window-cleaning/"><span class="ddicon">🏠</span>Interior Window Cleaning</a>
-        <a href="/services/screen-cleaning/"><span class="ddicon">🔲</span>Screen Cleaning</a>
-        <a href="/services/track-detailing/"><span class="ddicon">🔧</span>Track Detailing</a>
-        <a href="/services/solar-panel-cleaning/"><span class="ddicon">☀️</span>Solar Panel Cleaning</a>
+        <a href="/services/window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Window Cleaning</a>
+        <a href="/services/exterior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Exterior Window Cleaning</a>
+        <a href="/services/interior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Interior Window Cleaning</a>
+        <a href="/services/screen-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#grid-2x2"/></svg></span>Screen Cleaning</a>
+        <a href="/services/track-detailing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#wrench"/></svg></span>Track Detailing</a>
+        <a href="/services/solar-panel-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#sun"/></svg></span>Solar Panel Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/gutter-cleaning/"><span class="ddicon">🍃</span>Gutter Cleaning</a>
-        <a href="/services/roof-washing/"><span class="ddicon">🏠</span>Roof Washing</a>
-        <a href="/services/house-washing/"><span class="ddicon">🏡</span>House Washing</a>
-        <a href="/services/soft-washing/"><span class="ddicon">🌊</span>Soft Washing</a>
-        <a href="/services/pressure-washing/"><span class="ddicon">⚡</span>Pressure Washing</a>
+        <a href="/services/gutter-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>Gutter Cleaning</a>
+        <a href="/services/roof-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Roof Washing</a>
+        <a href="/services/house-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>House Washing</a>
+        <a href="/services/soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>Soft Washing</a>
+        <a href="/services/pressure-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Pressure Washing</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/permanent-led-lighting/"><span class="ddicon">💡</span>Permanent LED Lighting</a>
+        <a href="/services/permanent-led-lighting/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lightbulb"/></svg></span>Permanent LED Lighting</a>
       </div>
     </div>
     <div class="nav-dropdown">
       <a href="/services/commercial-window-cleaning/">Commercial</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/commercial-window-cleaning/"><span class="ddicon">🪟</span>Commercial Window Cleaning</a>
-        <a href="/services/commercial-power-washing/"><span class="ddicon">⚡</span>Commercial Power Washing</a>
-        <a href="/services/storefront-cleaning/"><span class="ddicon">🏪</span>Storefront Cleaning</a>
-        <a href="/services/building-soft-washing/"><span class="ddicon">🏗️</span>Building Soft Washing</a>
-        <a href="/services/parking-lot-cleaning/"><span class="ddicon">🅿️</span>Parking Lot Cleaning</a>
-        <a href="/services/gas-station-cleaning/"><span class="ddicon">⛽</span>Gas Station Cleaning</a>
+        <a href="/services/commercial-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Commercial Window Cleaning</a>
+        <a href="/services/commercial-power-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Commercial Power Washing</a>
+        <a href="/services/storefront-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#store"/></svg></span>Storefront Cleaning</a>
+        <a href="/services/building-soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building"/></svg></span>Building Soft Washing</a>
+        <a href="/services/parking-lot-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#square-parking"/></svg></span>Parking Lot Cleaning</a>
+        <a href="/services/gas-station-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#fuel"/></svg></span>Gas Station Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon">🏢</span>All Commercial Services</a>
+        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></span>All Commercial Services</a>
       </div>
     </div>
     <a href="/#reviews">Reviews</a>
@@ -305,7 +325,7 @@
     <a href="/contact/">Contact</a>
   </div>
   <div class="nav-cta">
-    <a href="tel:+12364731857" class="nav-phone">📞 (236) 473-1857</a>
+    <a href="tel:+12364731857" class="nav-phone"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> (236) 473-1857</a>
   </div>
   <button class="mobile-menu-btn" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -322,7 +342,7 @@
       <a href="/services/soft-washing/">Soft Washing</a><span class="sep">›</span>
       <span>Surrey</span>
     </nav>
-    <h1>Soft Washing<br/><span class="green">Surrey</span></h1>
+    <h1>Soft Washing<br/>Surrey</h1>
     <p class="hero-sub">Low-pressure house, roof and fence cleaning for Surrey homes, from South Surrey to Fleetwood. Kills moss and algae at the root, safe on every surface.</p>
     <div class="hero-actions">
       <a href="tel:+12364731857" class="btn-primary">Call (236) 473-1857</a>
@@ -448,7 +468,7 @@
   <div class="section-inner">
     <div class="cta-content">
       <p style="font-size:0.85rem;font-weight:700;color:var(--lime);margin-bottom:14px;font-family:'Inter',sans-serif;margin-bottom:24px;">Ready to book?</p>
-      <h2 class="cta-title">Soft Washing<br/><span class="green-glow">Surrey</span></h2>
+      <h2 class="cta-title">Soft Washing<br/>Surrey</h2>
       <a href="tel:+12364731857" class="cta-phone">(236) 473-1857</a>
       <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;">
         <a href="tel:+12364731857" class="btn-primary">Call for a free quote</a>

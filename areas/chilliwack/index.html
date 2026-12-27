@@ -112,7 +112,7 @@
             "name": "Can you clean gutters during fall in Chilliwack?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, and we strongly recommend it — Chilliwack's tree coverage means gutters fill quickly each fall. We recommend booking in October–November before the heaviest rains arrive and blocked gutters cause water damage."
+              "text": "Yes, and we strongly recommend it. Chilliwack's tree coverage means gutters fill quickly each fall. We recommend booking in October–November before the heaviest rains arrive and blocked gutters cause water damage."
             }
           },
           {
@@ -270,28 +270,48 @@
 @keyframes navRGB{to{background-position:300% 0;}}
 @media (max-width: 768px){ .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: rgba(10,10,10,0.97); padding: 20px; gap: 20px; border-top: 1px solid rgba(255,255,255,0.08); } }
 </style>
+<style>
+/* Clean-up pass: matches the homepage. Line icons, solid buttons, one-colour headings, sentence-case labels. */
+html{font-synthesis-weight:none}
+.ic{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.2em;flex-shrink:0;color:var(--green)}
+.btn-primary .ic,.btn-outline .ic,.nav-phone .ic,.cta-phone .ic,.nav-call .ic{color:inherit}
+.stars-row{color:#FFC83D;letter-spacing:2px}
+.btn-primary{background:var(--green)!important;color:#000;box-shadow:none!important;border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.btn-primary::after{display:none}
+.btn-primary:hover{background:var(--lime)!important;box-shadow:none!important;transform:translateY(-1px)}
+.btn-primary:active{background:var(--green)!important;transform:none}
+.btn-primary:focus-visible,.btn-outline:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-outline{border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.nav-links a{text-transform:none;letter-spacing:.01em;font-size:.92rem}
+.trust-item,.stats-label,.hero-badge,.hero-eyebrow,.ba-corner-label,.footer-col-title{text-transform:none;letter-spacing:.01em;font-size:.85rem}
+.hero-eyebrow .dot{animation:none}
+.ba-handle-knob{background:var(--green)!important;box-shadow:0 2px 8px rgba(0,0,0,.5)!important}
+.ba-single{grid-template-columns:minmax(0,760px)!important}
+.benefits-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.benefits-visual::before{display:none}
+</style>
 </head>
 <body>
 
 <!-- TRUST TICKER -->
 <div class="trust-ticker" aria-hidden="true">
   <div class="trust-track">
-    <span class="trust-item"><span class="ti">✅</span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🛡️</span>Fully Insured — $5M</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">📍</span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⭐</span>5-Star Rated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">💬</span>Free Quotes — Fast Response</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🏔️</span>Fraser Valley Based</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🔒</span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⚡</span>Same-Week Booking</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">✅</span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🛡️</span>Fully Insured — $5M</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">📍</span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⭐</span>5-Star Rated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">💬</span>Free Quotes — Fast Response</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🏔️</span>Fraser Valley Based</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🔒</span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⚡</span>Same-Week Booking</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></span>Fraser Valley Based</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lock"/></svg></span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></span>Fraser Valley Based</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lock"/></svg></span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">◆</span>
   </div>
 </div>
 
@@ -304,33 +324,33 @@
     <div class="nav-dropdown">
       <a href="/services/">Services</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/window-cleaning/"><span class="ddicon">🪟</span>Window Cleaning</a>
-        <a href="/services/exterior-window-cleaning/"><span class="ddicon">🪟</span>Exterior Window Cleaning</a>
-        <a href="/services/interior-window-cleaning/"><span class="ddicon">🏠</span>Interior Window Cleaning</a>
-        <a href="/services/screen-cleaning/"><span class="ddicon">🔲</span>Screen Cleaning</a>
-        <a href="/services/track-detailing/"><span class="ddicon">🔧</span>Track Detailing</a>
-        <a href="/services/solar-panel-cleaning/"><span class="ddicon">☀️</span>Solar Panel Cleaning</a>
+        <a href="/services/window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Window Cleaning</a>
+        <a href="/services/exterior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Exterior Window Cleaning</a>
+        <a href="/services/interior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Interior Window Cleaning</a>
+        <a href="/services/screen-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#grid-2x2"/></svg></span>Screen Cleaning</a>
+        <a href="/services/track-detailing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#wrench"/></svg></span>Track Detailing</a>
+        <a href="/services/solar-panel-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#sun"/></svg></span>Solar Panel Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/gutter-cleaning/"><span class="ddicon">🍃</span>Gutter Cleaning</a>
-        <a href="/services/roof-washing/"><span class="ddicon">🏠</span>Roof Washing</a>
-        <a href="/services/house-washing/"><span class="ddicon">🏡</span>House Washing</a>
-        <a href="/services/soft-washing/"><span class="ddicon">🌊</span>Soft Washing</a>
-        <a href="/services/pressure-washing/"><span class="ddicon">⚡</span>Pressure Washing</a>
+        <a href="/services/gutter-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>Gutter Cleaning</a>
+        <a href="/services/roof-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Roof Washing</a>
+        <a href="/services/house-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>House Washing</a>
+        <a href="/services/soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>Soft Washing</a>
+        <a href="/services/pressure-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Pressure Washing</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/permanent-led-lighting/"><span class="ddicon">💡</span>Permanent LED Lighting</a>
+        <a href="/services/permanent-led-lighting/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lightbulb"/></svg></span>Permanent LED Lighting</a>
       </div>
     </div>
     <div class="nav-dropdown">
       <a href="/services/commercial-window-cleaning/">Commercial</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/commercial-window-cleaning/"><span class="ddicon">🪟</span>Commercial Window Cleaning</a>
-        <a href="/services/commercial-power-washing/"><span class="ddicon">⚡</span>Commercial Power Washing</a>
-        <a href="/services/storefront-cleaning/"><span class="ddicon">🏪</span>Storefront Cleaning</a>
-        <a href="/services/building-soft-washing/"><span class="ddicon">🏗️</span>Building Soft Washing</a>
-        <a href="/services/parking-lot-cleaning/"><span class="ddicon">🅿️</span>Parking Lot Cleaning</a>
-        <a href="/services/gas-station-cleaning/"><span class="ddicon">⛽</span>Gas Station Cleaning</a>
+        <a href="/services/commercial-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Commercial Window Cleaning</a>
+        <a href="/services/commercial-power-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Commercial Power Washing</a>
+        <a href="/services/storefront-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#store"/></svg></span>Storefront Cleaning</a>
+        <a href="/services/building-soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building"/></svg></span>Building Soft Washing</a>
+        <a href="/services/parking-lot-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#square-parking"/></svg></span>Parking Lot Cleaning</a>
+        <a href="/services/gas-station-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#fuel"/></svg></span>Gas Station Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon">🏢</span>All Commercial Services</a>
+        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></span>All Commercial Services</a>
       </div>
     </div>
     <a href="/#reviews">Reviews</a>
@@ -338,7 +358,7 @@
     <a href="/contact/">Contact</a>
   </div>
   <div class="nav-cta">
-    <a href="tel:+12364731857" class="nav-phone">📞 (236) 473-1857</a>
+    <a href="tel:+12364731857" class="nav-phone"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> (236) 473-1857</a>
   </div>
   <button class="mobile-menu-btn" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -359,17 +379,17 @@
       <span>Chilliwack</span>
     </nav>
     <div class="hero-eyebrow"><span class="dot"></span>Serving Chilliwack, BC</div>
-    <h1 class="area-hero-title">Exterior Cleaning<br/><span class="green">Chilliwack</span></h1>
-    <p class="area-hero-sub">Trusted exterior cleaning for Chilliwack homes and businesses. From Sardis to Vedder Crossing — keeping Fraser Valley's eastern communities clean since day one.</p>
+    <h1 class="area-hero-title">Exterior Cleaning<br/>Chilliwack</h1>
+    <p class="area-hero-sub">Trusted exterior cleaning for Chilliwack homes and businesses. From Sardis to Vedder Crossing, keeping Fraser Valley's eastern communities clean since day one.</p>
     <div class="hero-actions">
-      <a href="tel:+12364731857" class="btn-primary">📞 Call For a Free Quote</a>
+      <a href="tel:+12364731857" class="btn-primary"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> Call For a Free Quote</a>
       <a href="/contact/" class="btn-outline">Book Online</a>
     </div>
     <div class="hero-badges">
-      <div class="hero-badge"><span class="icon">⭐</span>5-Star Rated</div>
-      <div class="hero-badge"><span class="icon">🛡</span>Fully Insured</div>
-      <div class="hero-badge"><span class="icon">✅</span>WorkSafeBC</div>
-      <div class="hero-badge"><span class="icon">⚡</span>Same-Week Booking</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</div>
     </div>
   </div>
 </section>
@@ -379,25 +399,24 @@
   <div style="max-width:1200px;margin:0 auto;padding:0 40px;">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;" class="intro-grid">
       <div>
-        <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--lime);margin-bottom:16px;font-family:'Inter',sans-serif;">Why Chilliwack Properties Need Regular Cleaning</p>
-        <h2 style="font-family:'Anton',sans-serif;font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;margin-bottom:24px;">Chilliwack's Climate<br/>Works Against<br/><span style="color:var(--green);">Your Home</span></h2>
-        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:20px;">Chilliwack sits at the eastern end of the Fraser Valley, flanked by mountains that funnel moisture-laden Pacific air directly over the city. The result is one of the highest annual rainfall totals in the Lower Mainland — and a near-constant battle against moss, algae, lichen, and mildew on every exterior surface.</p>
-        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:20px;">Neighbourhoods like Sardis, Promontory, and Chilliwack Mountain sit under dense tree canopy, which compounds the problem. Organic debris — pine needles, cottonwood fluff, leaf litter — piles up in gutters and on roofs year-round. Left unchecked, this leads to blocked drainage, rotting fascia boards, and shingle damage that costs far more to repair than it would have to prevent.</p>
-        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;">AClean has been serving Chilliwack homes since day one. We know which neighbourhoods see the worst moss growth, which seasons demand the most from your gutters, and how to clean each surface type safely. We're not a Lower Mainland company that occasionally drives out east — Chilliwack is a regular route for our crew.</p>
+        <h2 style="font-family:'Anton',sans-serif;font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;margin-bottom:24px;">Chilliwack's Climate<br/>Works Against<br/>Your Home</h2>
+        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:20px;">Chilliwack sits at the eastern end of the Fraser Valley, flanked by mountains that funnel moisture-laden Pacific air directly over the city. The result is one of the highest annual rainfall totals in the Lower Mainland, and a near-constant battle against moss, algae, lichen, and mildew on every exterior surface.</p>
+        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:20px;">Neighbourhoods like Sardis, Promontory, and Chilliwack Mountain sit under dense tree canopy, which compounds the problem. Organic debris (pine needles, cottonwood fluff, leaf litter) piles up in gutters and on roofs year-round. Left unchecked, this leads to blocked drainage, rotting fascia boards, and shingle damage that costs far more to repair than it would have to prevent.</p>
+        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;">AClean has been serving Chilliwack homes since day one. We know which neighbourhoods see the worst moss growth, which seasons demand the most from your gutters, and how to clean each surface type safely. We're not a Lower Mainland company that occasionally drives out east. Chilliwack is a regular route for our crew.</p>
       </div>
       <div style="display:flex;flex-direction:column;gap:20px;">
         <div style="background:var(--elevated);border:1px solid rgba(76,187,23,0.15);border-radius:18px;padding:28px 24px;">
-          <div style="font-size:2rem;margin-bottom:12px;">🌧️</div>
+          <div style="font-size:2rem;margin-bottom:12px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#cloud-rain"/></svg></div>
           <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:0.04em;color:#fff;margin-bottom:8px;">High Annual Rainfall</h3>
-          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Chilliwack's mountain-fed rainfall accelerates moss and algae growth on roofs, siding, and driveways — surfaces that look clean in summer can be covered by spring. Annual cleaning is essential maintenance, not optional upkeep.</p>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Chilliwack's mountain-fed rainfall accelerates moss and algae growth on roofs, siding, and driveways. Surfaces that look clean in summer can be covered by spring. Annual cleaning is essential maintenance, not optional upkeep.</p>
         </div>
         <div style="background:var(--elevated);border:1px solid rgba(76,187,23,0.15);border-radius:18px;padding:28px 24px;">
-          <div style="font-size:2rem;margin-bottom:12px;">🌲</div>
+          <div style="font-size:2rem;margin-bottom:12px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#trees"/></svg></div>
           <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:0.04em;color:#fff;margin-bottom:8px;">Heavy Tree Coverage</h3>
-          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Sardis, Promontory, and Garrison Heights sit under significant tree canopy. Gutters fill with pine needles and leaves every fall and spring — requiring two cleans per year minimum to prevent overflow and water damage to foundations.</p>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Sardis, Promontory, and Garrison Heights sit under significant tree canopy. Gutters fill with pine needles and leaves every fall and spring, requiring two cleans per year minimum to prevent overflow and water damage to foundations.</p>
         </div>
         <div style="background:var(--elevated);border:1px solid rgba(76,187,23,0.15);border-radius:18px;padding:28px 24px;">
-          <div style="font-size:2rem;margin-bottom:12px;">🏔️</div>
+          <div style="font-size:2rem;margin-bottom:12px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></div>
           <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:0.04em;color:#fff;margin-bottom:8px;">Mountain Road Film</h3>
           <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Homes near the Vedder Road and Highway 1 corridors collect road grime, diesel particulates, and winter sand that embed into siding and windows. Regular house washing and window cleaning removes this film before it permanently stains.</p>
         </div>
@@ -411,38 +430,37 @@
 <section class="services-section">
   <div class="section-inner">
     <div class="fade-up">
-      <div class="section-label">Our Services</div>
-      <h2 class="section-title">Services in <span style="color:var(--green)">Chilliwack</span></h2>
-      <p class="section-desc">Roof washing and gutter cleaning are the highest-demand services in Chilliwack — where the Fraser Valley's eastern climate drives persistent moss growth and heavy leaf fall each season.</p>
+      <h2 class="section-title">Services in Chilliwack</h2>
+      <p class="section-desc">Roof washing and gutter cleaning are the highest-demand services in Chilliwack, where the Fraser Valley's eastern climate drives persistent moss growth and heavy leaf fall each season.</p>
     </div>
     <div class="services-grid fade-up">
       <a href="/services/roof-washing/chilliwack/" class="service-card">
-        <span class="svc-icon">🏠</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>
         <div class="svc-name">Roof Washing</div>
-        <p class="svc-desc">Chilliwack's wet mountain climate is relentless on roofs. Our soft wash process kills moss and algae at the root — without pressure that voids shingle warranties.</p>
+        <p class="svc-desc">Chilliwack's wet mountain climate is relentless on roofs. Our soft wash process kills moss and algae at the root, without pressure that voids shingle warranties.</p>
       </a>
       <a href="/services/gutter-cleaning/chilliwack/" class="service-card">
-        <span class="svc-icon">🍃</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>
         <div class="svc-name">Gutter Cleaning</div>
         <p class="svc-desc">Dense tree coverage in Sardis and Promontory means gutters fill fast every fall. We clear and flush all runs, inspect for damage, and get you ready for the rainy season.</p>
       </a>
       <a href="/services/house-washing/" class="service-card">
-        <span class="svc-icon">🏡</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>
         <div class="svc-name">House Washing</div>
-        <p class="svc-desc">Full exterior wash for Chilliwack homes — removing green algae, road film, and mildew from all cladding types with biodegradable detergents and low-pressure rinse.</p>
+        <p class="svc-desc">Full exterior wash for Chilliwack homes, removing green algae, road film, and mildew from all cladding types with biodegradable detergents and low-pressure rinse.</p>
       </a>
       <a href="/services/window-cleaning/chilliwack/" class="service-card">
-        <span class="svc-icon">🪟</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>
         <div class="svc-name">Window Cleaning</div>
         <p class="svc-desc">Streak-free window cleaning for Chilliwack residential and commercial properties. We take care of mineral deposits and pollen build-up that accumulate through BC's long pollen seasons.</p>
       </a>
       <a href="/services/soft-washing/chilliwack/" class="service-card">
-        <span class="svc-icon">🌊</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>
         <div class="svc-name">Soft Washing</div>
         <p class="svc-desc">Low-pressure bio-treatment for Chilliwack's persistant moss and algae. Kills organisms at the root for results that last 2–3x longer than pressure washing alone.</p>
       </a>
       <a href="/services/pressure-washing/" class="service-card">
-        <span class="svc-icon">⚡</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>
         <div class="svc-name">Pressure Washing</div>
         <p class="svc-desc">Driveways, decks, patios, and retaining walls power-washed throughout Chilliwack. Ideal for post-winter clean-ups and seasonal property refreshes.</p>
       </a>
@@ -454,39 +472,38 @@
 <section style="padding:80px 0;background:var(--charcoal);">
   <div style="max-width:1200px;margin:0 auto;padding:0 40px;">
     <div style="text-align:center;max-width:640px;margin:0 auto 56px;">
-      <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--lime);margin-bottom:16px;font-family:'Inter',sans-serif;">Why Choose AClean</p>
-      <h2 style="font-family:'Anton',sans-serif;font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;">The Chilliwack Crew<br/><span style="color:var(--green);">That Shows Up</span></h2>
+      <h2 style="font-family:'Anton',sans-serif;font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;">The Chilliwack Crew<br/>That Shows Up</h2>
     </div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;" class="why-grid">
       <div style="background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:32px 24px;">
-        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;">📍</div>
+        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></div>
         <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">We Actually Serve Chilliwack</h3>
-        <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Many Fraser Valley cleaning companies list Chilliwack but add hefty travel fees or simply don't come out. We run regular Chilliwack routes — you pay our standard rate, not a travel penalty for living east of Abbotsford.</p>
+        <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Many Fraser Valley cleaning companies list Chilliwack but add hefty travel fees or simply don't come out. We run regular Chilliwack routes. You pay our standard rate, not a travel penalty for living east of Abbotsford.</p>
       </div>
       <div style="background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:32px 24px;">
-        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;">🛡️</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">Fully Insured — $5M Liability</h3>
+        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">Fully Insured, $5M Liability</h3>
         <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">We carry $5 million in general liability insurance and all technicians are registered under WorkSafeBC. Certificates of insurance are available on request for property managers and strata councils.</p>
       </div>
       <div style="background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:32px 24px;">
-        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;">✅</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">Safe Methods — No Voided Warranties</h3>
+        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">Safe Methods, No Voided Warranties</h3>
         <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">We never use high-pressure washing on roofing materials. Our soft wash process uses low-pressure and biodegradable solutions that kill moss and algae at the root without voiding your shingle manufacturer warranty.</p>
       </div>
       <div style="background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:32px 24px;">
-        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;">⚡</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">Fast Booking — Same Week</h3>
+        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">Fast Booking, Same Week</h3>
         <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Most Chilliwack bookings are scheduled within 3–5 business days. For urgent roof or gutter jobs before heavy rain, call us directly and we'll prioritize your booking where possible.</p>
       </div>
       <div style="background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:32px 24px;">
-        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;">⭐</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">165+ Five-Star Reviews</h3>
-        <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Our 5-star rating across 200+ Google reviews reflects the standard we hold ourselves to on every job — whether it's a Sardis townhouse or a rural acreage property near the Vedder River.</p>
+        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">200+ Five-Star Reviews</h3>
+        <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Our 5-star rating across 200+ Google reviews reflects the standard we hold ourselves to on every job, whether it's a Sardis townhouse or a rural acreage property near the Vedder River.</p>
       </div>
       <div style="background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:32px 24px;">
-        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;">💬</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">Free Quotes — No Surprises</h3>
-        <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">We provide free, no-obligation quotes within 2 hours. The price you're quoted is the price you pay — no hidden charges for travel to Chilliwack, difficult access, or multi-storey properties.</p>
+        <div style="width:48px;height:48px;background:rgba(76,187,23,0.12);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:0.04em;color:#fff;margin-bottom:10px;">Free Quotes, No Surprises</h3>
+        <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">We provide free, no-obligation quotes within 2 hours. The price you're quoted is the price you pay. No hidden charges for travel to Chilliwack, difficult access, or multi-storey properties.</p>
       </div>
     </div>
   </div>
@@ -497,20 +514,19 @@
 <section style="padding:80px 0;background:var(--surface);border-top:1px solid rgba(255,255,255,0.05);">
   <div style="max-width:1200px;margin:0 auto;padding:0 40px;">
     <div style="text-align:center;max-width:600px;margin:0 auto 48px;">
-      <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--lime);margin-bottom:16px;font-family:'Inter',sans-serif;">What Chilliwack Clients Say</p>
-      <h2 style="font-family:'Anton',sans-serif;font-size:clamp(28px,3.5vw,48px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;">Real Reviews From<br/><span style="color:var(--green);">Your Neighbours</span></h2>
+      <h2 style="font-family:'Anton',sans-serif;font-size:clamp(28px,3.5vw,48px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;">Real Reviews From<br/>Your Neighbours</h2>
     </div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;" class="review-grid">
       <div style="background:var(--elevated);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:28px 24px;">
-        <div style="display:flex;gap:3px;margin-bottom:16px;">⭐⭐⭐⭐⭐</div>
-        <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.75;margin-bottom:20px;">"Had AClean come out for a full roof wash and gutter clean in Sardis. The crew was professional from start to finish — they protected my garden beds, explained exactly what they were doing, and the roof looks like new. Would absolutely book again."</p>
+        <div style="display:flex;gap:3px;margin-bottom:16px;" class="stars-row" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.75;margin-bottom:20px;">"Had AClean come out for a full roof wash and gutter clean in Sardis. The crew was professional from start to finish. They protected my garden beds, explained exactly what they were doing, and the roof looks like new. Would absolutely book again."</p>
         <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:16px;">
           <div style="font-weight:700;font-size:0.9rem;color:#fff;">Mike T.</div>
           <div style="font-size:0.78rem;color:rgba(255,255,255,0.35);font-family:'Inter',sans-serif;">Sardis, Chilliwack</div>
         </div>
       </div>
       <div style="background:var(--elevated);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:28px 24px;">
-        <div style="display:flex;gap:3px;margin-bottom:16px;">⭐⭐⭐⭐⭐</div>
+        <div style="display:flex;gap:3px;margin-bottom:16px;" class="stars-row" role="img" aria-label="5 out of 5 stars">★★★★★</div>
         <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.75;margin-bottom:20px;">"I was nervous about having the windows done on my two-storey in Promontory but the team used a water-fed pole system and didn't need ladders on my roof at all. Streak-free results and they were done in under two hours. Very impressed."</p>
         <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:16px;">
           <div style="font-weight:700;font-size:0.9rem;color:#fff;">Sandra L.</div>
@@ -518,7 +534,7 @@
         </div>
       </div>
       <div style="background:var(--elevated);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:28px 24px;">
-        <div style="display:flex;gap:3px;margin-bottom:16px;">⭐⭐⭐⭐⭐</div>
+        <div style="display:flex;gap:3px;margin-bottom:16px;" class="stars-row" role="img" aria-label="5 out of 5 stars">★★★★★</div>
         <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.75;margin-bottom:20px;">"Got three quotes for my acreage property near Vedder Crossing. AClean wasn't the cheapest but the difference in professionalism was clear. They showed up exactly when they said, used the right equipment for a cedar shake roof, and the results speak for themselves."</p>
         <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:16px;">
           <div style="font-weight:700;font-size:0.9rem;color:#fff;">Dave K.</div>
@@ -534,8 +550,7 @@
 <section class="neighborhoods-section">
   <div class="section-inner">
     <div class="fade-up">
-      <div class="section-label">Coverage</div>
-      <h2 class="section-title">Neighbourhoods in <span style="color:var(--green)">Chilliwack</span></h2>
+      <h2 class="section-title">Neighbourhoods in Chilliwack</h2>
       <p class="section-desc">We cover all of Chilliwack and surrounding areas. Here are the main communities we serve:</p>
     </div>
     <div class="neighborhoods-grid fade-up">
@@ -555,8 +570,7 @@
 <section class="faq-section">
   <div class="section-inner">
     <div class="fade-up" style="text-align:center;max-width:640px;margin:0 auto;">
-      <div class="section-label">Common Questions</div>
-      <h2 class="section-title">FAQs — <span style="color:var(--green)">Chilliwack</span></h2>
+      <h2 class="section-title">Chilliwack FAQs</h2>
     </div>
     <div class="faq-list fade-up">
       <div class="faq-item">
@@ -574,7 +588,7 @@
           <div class="faq-icon">+</div>
         </button>
         <div class="faq-a">
-          <p>Yes. Chilliwack's high rainfall and surrounding mountains create persistent moss and algae problems on roofs across the valley. Soft washing is the safest and most effective solution — removing organisms at the root and extending roof life by years.</p>
+          <p>Yes. Chilliwack's high rainfall and surrounding mountains create persistent moss and algae problems on roofs across the valley. Soft washing is the safest and most effective solution, removing organisms at the root and extending roof life by years.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -583,7 +597,7 @@
           <div class="faq-icon">+</div>
         </button>
         <div class="faq-a">
-          <p>Yes, and we strongly recommend it — Chilliwack's tree coverage means gutters fill quickly each fall. We recommend booking in October–November before the heaviest rains arrive and blocked gutters cause water damage to fascia and foundations.</p>
+          <p>Yes, and we strongly recommend it. Chilliwack's tree coverage means gutters fill quickly each fall. We recommend booking in October–November before the heaviest rains arrive and blocked gutters cause water damage to fascia and foundations.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -604,20 +618,19 @@
 <!-- Nearby Areas -->
 <section style="padding:72px 0;background:var(--charcoal);border-top:1px solid rgba(76,187,23,0.08);">
   <div style="max-width:1200px;margin:0 auto;padding:0 40px;">
-    <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--lime);margin-bottom:12px;font-family:'Inter',sans-serif;">We Also Serve</p>
     <h2 style="font-family:'Anton',sans-serif;font-size:clamp(24px,3vw,38px);letter-spacing:-0.01em;text-transform:uppercase;color:#fff;margin-bottom:32px;">Nearby Service Areas</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;">
       <a href="/areas/abbotsford/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Abbotsford</span>
       </a>      <a href="/areas/hope/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Hope</span>
       </a>      <a href="/areas/agassiz/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Agassiz</span>
       </a>      <a href="/areas/cultus-lake/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Cultus Lake</span>
       </a>    </div>
   </div>
@@ -626,8 +639,7 @@
   <div class="cta-bg"></div>
   <div class="section-inner">
     <div class="cta-content fade-up">
-      <div class="section-label" style="justify-content:center;margin-bottom:24px;">Ready To Start?</div>
-      <h2 class="cta-title">Serving<br/><span class="green-glow">Chilliwack</span><br/>Today</h2>
+      <h2 class="cta-title">Serving<br/>Chilliwack<br/>Today</h2>
       <a href="tel:+12364731857" class="cta-phone">(236) 473-1857</a>
       <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;">
         <a href="tel:+12364731857" class="btn-primary">Call Now</a>

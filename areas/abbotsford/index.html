@@ -96,7 +96,7 @@
             "name": "Do you serve East Abbotsford and rural areas?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, including Sumas Prairie and surrounding agricultural communities. We serve all of Abbotsford — from the City Centre and Clearbrook to East Abbotsford and rural properties near the US border."
+              "text": "Yes, including Sumas Prairie and surrounding agricultural communities. We serve all of Abbotsford, from the City Centre and Clearbrook to East Abbotsford and rural properties near the US border."
             }
           },
           {
@@ -104,7 +104,7 @@
             "name": "Does Abbotsford's climate cause extra moss buildup?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes — Abbotsford's wet winters and warm summers create ideal conditions for moss and algae growth on roofs and exterior surfaces. We recommend annual roof washing to prevent costly damage to shingles and fascia."
+              "text": "Yes, Abbotsford's wet winters and warm summers create ideal conditions for moss and algae growth on roofs and exterior surfaces. We recommend annual roof washing to prevent costly damage to shingles and fascia."
             }
           },
           {
@@ -112,7 +112,7 @@
             "name": "Can you clean stucco and Hardie board exteriors in Abbotsford?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, we use low-pressure soft washing that's safe for all exterior cladding types common in Abbotsford — including stucco, Hardie board, vinyl siding, and wood. Our solutions won't damage painted surfaces or cause water intrusion."
+              "text": "Yes, we use low-pressure soft washing that's safe for all exterior cladding types common in Abbotsford, including stucco, Hardie board, vinyl siding, and wood. Our solutions won't damage painted surfaces or cause water intrusion."
             }
           },
           {
@@ -270,28 +270,48 @@
 @keyframes navRGB{to{background-position:300% 0;}}
 @media (max-width: 768px){ .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: rgba(10,10,10,0.97); padding: 20px; gap: 20px; border-top: 1px solid rgba(255,255,255,0.08); } }
 </style>
+<style>
+/* Clean-up pass: matches the homepage. Line icons, solid buttons, one-colour headings, sentence-case labels. */
+html{font-synthesis-weight:none}
+.ic{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.2em;flex-shrink:0;color:var(--green)}
+.btn-primary .ic,.btn-outline .ic,.nav-phone .ic,.cta-phone .ic,.nav-call .ic{color:inherit}
+.stars-row{color:#FFC83D;letter-spacing:2px}
+.btn-primary{background:var(--green)!important;color:#000;box-shadow:none!important;border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.btn-primary::after{display:none}
+.btn-primary:hover{background:var(--lime)!important;box-shadow:none!important;transform:translateY(-1px)}
+.btn-primary:active{background:var(--green)!important;transform:none}
+.btn-primary:focus-visible,.btn-outline:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-outline{border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.nav-links a{text-transform:none;letter-spacing:.01em;font-size:.92rem}
+.trust-item,.stats-label,.hero-badge,.hero-eyebrow,.ba-corner-label,.footer-col-title{text-transform:none;letter-spacing:.01em;font-size:.85rem}
+.hero-eyebrow .dot{animation:none}
+.ba-handle-knob{background:var(--green)!important;box-shadow:0 2px 8px rgba(0,0,0,.5)!important}
+.ba-single{grid-template-columns:minmax(0,760px)!important}
+.benefits-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.benefits-visual::before{display:none}
+</style>
 </head>
 <body>
 
 <!-- TRUST TICKER -->
 <div class="trust-ticker" aria-hidden="true">
   <div class="trust-track">
-    <span class="trust-item"><span class="ti">✅</span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🛡️</span>Fully Insured — $5M</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">📍</span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⭐</span>5-Star Rated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">💬</span>Free Quotes — Fast Response</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🏔️</span>Fraser Valley Based</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🔒</span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⚡</span>Same-Week Booking</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">✅</span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🛡️</span>Fully Insured — $5M</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">📍</span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⭐</span>5-Star Rated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">💬</span>Free Quotes — Fast Response</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🏔️</span>Fraser Valley Based</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🔒</span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⚡</span>Same-Week Booking</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></span>Fraser Valley Based</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lock"/></svg></span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></span>Fraser Valley Based</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lock"/></svg></span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">◆</span>
   </div>
 </div>
 
@@ -304,33 +324,33 @@
     <div class="nav-dropdown">
       <a href="/services/">Services</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/window-cleaning/"><span class="ddicon">🪟</span>Window Cleaning</a>
-        <a href="/services/exterior-window-cleaning/"><span class="ddicon">🪟</span>Exterior Window Cleaning</a>
-        <a href="/services/interior-window-cleaning/"><span class="ddicon">🏠</span>Interior Window Cleaning</a>
-        <a href="/services/screen-cleaning/"><span class="ddicon">🔲</span>Screen Cleaning</a>
-        <a href="/services/track-detailing/"><span class="ddicon">🔧</span>Track Detailing</a>
-        <a href="/services/solar-panel-cleaning/"><span class="ddicon">☀️</span>Solar Panel Cleaning</a>
+        <a href="/services/window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Window Cleaning</a>
+        <a href="/services/exterior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Exterior Window Cleaning</a>
+        <a href="/services/interior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Interior Window Cleaning</a>
+        <a href="/services/screen-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#grid-2x2"/></svg></span>Screen Cleaning</a>
+        <a href="/services/track-detailing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#wrench"/></svg></span>Track Detailing</a>
+        <a href="/services/solar-panel-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#sun"/></svg></span>Solar Panel Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/gutter-cleaning/"><span class="ddicon">🍃</span>Gutter Cleaning</a>
-        <a href="/services/roof-washing/"><span class="ddicon">🏠</span>Roof Washing</a>
-        <a href="/services/house-washing/"><span class="ddicon">🏡</span>House Washing</a>
-        <a href="/services/soft-washing/"><span class="ddicon">🌊</span>Soft Washing</a>
-        <a href="/services/pressure-washing/"><span class="ddicon">⚡</span>Pressure Washing</a>
+        <a href="/services/gutter-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>Gutter Cleaning</a>
+        <a href="/services/roof-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Roof Washing</a>
+        <a href="/services/house-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>House Washing</a>
+        <a href="/services/soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>Soft Washing</a>
+        <a href="/services/pressure-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Pressure Washing</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/permanent-led-lighting/"><span class="ddicon">💡</span>Permanent LED Lighting</a>
+        <a href="/services/permanent-led-lighting/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lightbulb"/></svg></span>Permanent LED Lighting</a>
       </div>
     </div>
     <div class="nav-dropdown">
       <a href="/services/commercial-window-cleaning/">Commercial</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/commercial-window-cleaning/"><span class="ddicon">🪟</span>Commercial Window Cleaning</a>
-        <a href="/services/commercial-power-washing/"><span class="ddicon">⚡</span>Commercial Power Washing</a>
-        <a href="/services/storefront-cleaning/"><span class="ddicon">🏪</span>Storefront Cleaning</a>
-        <a href="/services/building-soft-washing/"><span class="ddicon">🏗️</span>Building Soft Washing</a>
-        <a href="/services/parking-lot-cleaning/"><span class="ddicon">🅿️</span>Parking Lot Cleaning</a>
-        <a href="/services/gas-station-cleaning/"><span class="ddicon">⛽</span>Gas Station Cleaning</a>
+        <a href="/services/commercial-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Commercial Window Cleaning</a>
+        <a href="/services/commercial-power-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Commercial Power Washing</a>
+        <a href="/services/storefront-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#store"/></svg></span>Storefront Cleaning</a>
+        <a href="/services/building-soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building"/></svg></span>Building Soft Washing</a>
+        <a href="/services/parking-lot-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#square-parking"/></svg></span>Parking Lot Cleaning</a>
+        <a href="/services/gas-station-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#fuel"/></svg></span>Gas Station Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon">🏢</span>All Commercial Services</a>
+        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></span>All Commercial Services</a>
       </div>
     </div>
     <a href="/#reviews">Reviews</a>
@@ -338,7 +358,7 @@
     <a href="/contact/">Contact</a>
   </div>
   <div class="nav-cta">
-    <a href="tel:+12364731857" class="nav-phone">📞 (236) 473-1857</a>
+    <a href="tel:+12364731857" class="nav-phone"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> (236) 473-1857</a>
   </div>
   <button class="mobile-menu-btn" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -359,17 +379,17 @@
       <span>Abbotsford</span>
     </nav>
     <div class="hero-eyebrow"><span class="dot"></span>Serving Abbotsford, BC</div>
-    <h1 class="area-hero-title">Exterior Cleaning<br/><span class="green">Abbotsford</span></h1>
+    <h1 class="area-hero-title">Exterior Cleaning<br/>Abbotsford</h1>
     <p class="area-hero-sub">Abbotsford's preferred exterior cleaning service. Covering Clearbrook, Mill Lake, Sumas Prairie, and all surrounding communities with 5-star results every time.</p>
     <div class="hero-actions">
-      <a href="tel:+12364731857" class="btn-primary">📞 Call For a Free Quote</a>
+      <a href="tel:+12364731857" class="btn-primary"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> Call For a Free Quote</a>
       <a href="/contact/" class="btn-outline">Book Online</a>
     </div>
     <div class="hero-badges">
-      <div class="hero-badge"><span class="icon">⭐</span>5-Star Rated</div>
-      <div class="hero-badge"><span class="icon">🛡</span>Fully Insured</div>
-      <div class="hero-badge"><span class="icon">✅</span>WorkSafeBC</div>
-      <div class="hero-badge"><span class="icon">⚡</span>Same-Week Booking</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</div>
     </div>
   </div>
 </section>
@@ -379,27 +399,26 @@
   <div style="max-width:1200px;margin:0 auto;padding:0 40px;">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;" class="abby-intro-grid">
       <div>
-        <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--lime);margin-bottom:16px;font-family:'Inter',sans-serif;">Why Abbotsford Homes Need Professional Cleaning</p>
-        <h2 style="font-family:'Anton',sans-serif;font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;margin-bottom:24px;">Abbotsford's Wet Winters<br/>Create Year-Round<br/><span style="color:var(--green);">Cleaning Challenges</span></h2>
-        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:20px;">Abbotsford receives over 1,500 mm of rain annually — placing it consistently among BC's wettest cities. The combination of wet winters and warm, humid summers creates ideal conditions for moss and algae growth on rooftops, siding, and concrete surfaces across the city.</p>
+        <h2 style="font-family:'Anton',sans-serif;font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;margin-bottom:24px;">Abbotsford's Wet Winters<br/>Create Year-Round<br/>Cleaning Challenges</h2>
+        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:20px;">Abbotsford receives over 1,500 mm of rain annually, placing it consistently among BC's wettest cities. The combination of wet winters and warm, humid summers creates ideal conditions for moss and algae growth on rooftops, siding, and concrete surfaces across the city.</p>
         <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:20px;">From the new subdivisions of East Abbotsford to the established neighbourhoods of Clearbrook and West Abbotsford, virtually every home in the city deals with green algae on north-facing walls and roof sections. Properties near Sumas Prairie and rural areas east of town often face even heavier buildup due to increased moisture and agricultural dust settling on surfaces.</p>
-        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;">AClean serves Abbotsford regularly and understands the specific cladding types common here — stucco, Hardie board, and vinyl siding each require different cleaning approaches. We tailor our process to your property so you get lasting results without damage to painted or delicate surfaces.</p>
+        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;">AClean serves Abbotsford regularly and understands the specific cladding types common here: stucco, Hardie board, and vinyl siding each require different cleaning approaches. We tailor our process to your property so you get lasting results without damage to painted or delicate surfaces.</p>
       </div>
       <div style="display:flex;flex-direction:column;gap:20px;">
         <div style="background:var(--elevated);border:1px solid rgba(76,187,23,0.15);border-radius:18px;padding:28px 24px;">
-          <div style="font-size:2rem;margin-bottom:12px;">🌧️</div>
+          <div style="font-size:2rem;margin-bottom:12px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#cloud-rain"/></svg></div>
           <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:0.04em;color:#fff;margin-bottom:8px;">1,500mm+ Annual Rainfall</h3>
-          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Abbotsford is one of BC's wettest cities. This constant moisture promotes moss on rooftops and algae on all north-facing surfaces year-round — making annual professional cleaning essential for property maintenance.</p>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Abbotsford is one of BC's wettest cities. This constant moisture promotes moss on rooftops and algae on all north-facing surfaces year-round, making annual professional cleaning essential for property maintenance.</p>
         </div>
         <div style="background:var(--elevated);border:1px solid rgba(76,187,23,0.15);border-radius:18px;padding:28px 24px;">
-          <div style="font-size:2rem;margin-bottom:12px;">🏘️</div>
+          <div style="font-size:2rem;margin-bottom:12px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></div>
           <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:0.04em;color:#fff;margin-bottom:8px;">Dense New Development</h3>
-          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Abbotsford's rapid growth means thousands of homes built in the last decade — many with stucco and Hardie board that's highly susceptible to green staining. Soft washing is the only safe method for these surfaces.</p>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Abbotsford's rapid growth means thousands of homes built in the last decade, many with stucco and Hardie board that's highly susceptible to green staining. Soft washing is the only safe method for these surfaces.</p>
         </div>
         <div style="background:var(--elevated);border:1px solid rgba(76,187,23,0.15);border-radius:18px;padding:28px 24px;">
-          <div style="font-size:2rem;margin-bottom:12px;">🌾</div>
+          <div style="font-size:2rem;margin-bottom:12px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#wheat"/></svg></div>
           <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:0.04em;color:#fff;margin-bottom:8px;">Agricultural Dust & Pollen</h3>
-          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Abbotsford's farming community means high pollen and agricultural dust loads in spring and summer. This settles on windows and siding, dulling glass and staining painted surfaces — particularly for homes near Sumas Prairie and the rural east.</p>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.7;">Abbotsford's farming community means high pollen and agricultural dust loads in spring and summer. This settles on windows and siding, dulling glass and staining painted surfaces, particularly for homes near Sumas Prairie and the rural east.</p>
         </div>
       </div>
     </div>
@@ -411,38 +430,37 @@
 <section class="services-section">
   <div class="section-inner">
     <div class="fade-up">
-      <div class="section-label">Our Services</div>
-      <h2 class="section-title">Services in <span style="color:var(--green)">Abbotsford</span></h2>
-      <p class="section-desc">House washing and roof washing lead demand in Abbotsford — where wet winters and summer heat combine to accelerate moss growth and exterior staining.</p>
+      <h2 class="section-title">Services in Abbotsford</h2>
+      <p class="section-desc">House washing and roof washing lead demand in Abbotsford, where wet winters and summer heat combine to accelerate moss growth and exterior staining.</p>
     </div>
     <div class="services-grid fade-up">
       <a href="/services/window-cleaning/abbotsford/" class="service-card">
-        <span class="svc-icon">🪟</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>
         <div class="svc-name">Window Cleaning</div>
         <p class="svc-desc">Streak-free window cleaning for Abbotsford homes and businesses. We tackle hard water marks, road film, and seasonal pollen buildup with professional-grade tools.</p>
       </a>
       <a href="/services/roof-washing/" class="service-card">
-        <span class="svc-icon">🏠</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>
         <div class="svc-name">Roof Washing</div>
         <p class="svc-desc">Low-pressure soft washing removes moss, algae, and black streaks from Abbotsford roofs without voiding warranties or damaging shingles.</p>
       </a>
       <a href="/services/house-washing/" class="service-card">
-        <span class="svc-icon">🏡</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>
         <div class="svc-name">House Washing</div>
         <p class="svc-desc">Safe for stucco, Hardie board, vinyl siding, and wood. We restore your Abbotsford home's exterior to clean, bright, like-new condition.</p>
       </a>
       <a href="/services/gutter-cleaning/abbotsford/" class="service-card">
-        <span class="svc-icon">🍃</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>
         <div class="svc-name">Gutter Cleaning</div>
-        <p class="svc-desc">Clearing blocked gutters prevents water intrusion and fascia rot — a common issue across Abbotsford neighbourhoods with mature tree coverage.</p>
+        <p class="svc-desc">Clearing blocked gutters prevents water intrusion and fascia rot, a common issue across Abbotsford neighbourhoods with mature tree coverage.</p>
       </a>
       <a href="/services/soft-washing/abbotsford/" class="service-card">
-        <span class="svc-icon">🌊</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>
         <div class="svc-name">Soft Washing</div>
         <p class="svc-desc">Low-pressure bio-treatment kills moss and algae at the root, keeping Abbotsford surfaces cleaner for longer between service visits.</p>
       </a>
       <a href="/services/pressure-washing/" class="service-card">
-        <span class="svc-icon">⚡</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>
         <div class="svc-name">Pressure Washing</div>
         <p class="svc-desc">Driveways, patios, retaining walls, and commercial parking lots power-washed to a clean, safe finish throughout the Abbotsford area.</p>
       </a>
@@ -454,20 +472,19 @@
 <section style="padding:80px 0;background:var(--charcoal);">
   <div style="max-width:1200px;margin:0 auto;padding:0 40px;">
     <div style="text-align:center;max-width:600px;margin:0 auto 48px;">
-      <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--lime);margin-bottom:16px;font-family:'Inter',sans-serif;">What Abbotsford Clients Say</p>
-      <h2 style="font-family:'Anton',sans-serif;font-size:clamp(28px,3.5vw,48px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;">Trusted Across<br/><span style="color:var(--green);">All of Abbotsford</span></h2>
+      <h2 style="font-family:'Anton',sans-serif;font-size:clamp(28px,3.5vw,48px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;">Trusted Across<br/>All of Abbotsford</h2>
     </div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;" class="abby-review-grid">
       <div style="background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:28px 24px;">
-        <div style="display:flex;gap:3px;margin-bottom:16px;">⭐⭐⭐⭐⭐</div>
-        <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.75;margin-bottom:20px;">"Our Hardie board siding was covered in green algae — I was embarrassed to have guests over. AClean soft washed the entire exterior and it looks like a brand new home. They were careful around the landscaping and cleaned up completely after themselves."</p>
+        <div style="display:flex;gap:3px;margin-bottom:16px;" class="stars-row" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.75;margin-bottom:20px;">"Our Hardie board siding was covered in green algae. I was embarrassed to have guests over. AClean soft washed the entire exterior and it looks like a brand new home. They were careful around the landscaping and cleaned up completely after themselves."</p>
         <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:16px;">
           <div style="font-weight:700;font-size:0.9rem;color:#fff;">Karen B.</div>
           <div style="font-size:0.78rem;color:rgba(255,255,255,0.35);font-family:'Inter',sans-serif;">East Abbotsford</div>
         </div>
       </div>
       <div style="background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:28px 24px;">
-        <div style="display:flex;gap:3px;margin-bottom:16px;">⭐⭐⭐⭐⭐</div>
+        <div style="display:flex;gap:3px;margin-bottom:16px;" class="stars-row" role="img" aria-label="5 out of 5 stars">★★★★★</div>
         <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.75;margin-bottom:20px;">"Quick response, competitive price, and excellent roof wash. The moss was completely gone within a week of treatment. I've already booked them again for gutters in the fall. Very professional operation."</p>
         <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:16px;">
           <div style="font-weight:700;font-size:0.9rem;color:#fff;">Tom A.</div>
@@ -475,8 +492,8 @@
         </div>
       </div>
       <div style="background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:28px 24px;">
-        <div style="display:flex;gap:3px;margin-bottom:16px;">⭐⭐⭐⭐⭐</div>
-        <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.75;margin-bottom:20px;">"We manage several Abbotsford strata properties and AClean has become our go-to for window cleaning and pressure washing. They're reliable, professional, and carry the right insurance — which is non-negotiable for us."</p>
+        <div style="display:flex;gap:3px;margin-bottom:16px;" class="stars-row" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.75;margin-bottom:20px;">"We manage several Abbotsford strata properties and AClean has become our go-to for window cleaning and pressure washing. They're reliable, professional, and carry the right insurance, which is non-negotiable for us."</p>
         <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:16px;">
           <div style="font-weight:700;font-size:0.9rem;color:#fff;">Rachel M.</div>
           <div style="font-size:0.78rem;color:rgba(255,255,255,0.35);font-family:'Inter',sans-serif;">Strata Manager, Abbotsford</div>
@@ -491,8 +508,7 @@
 <section class="neighborhoods-section">
   <div class="section-inner">
     <div class="fade-up">
-      <div class="section-label">Coverage</div>
-      <h2 class="section-title">Neighbourhoods in <span style="color:var(--green)">Abbotsford</span></h2>
+      <h2 class="section-title">Neighbourhoods in Abbotsford</h2>
       <p class="section-desc">We cover all of Abbotsford and surrounding areas. Here are the main communities we serve:</p>
     </div>
     <div class="neighborhoods-grid fade-up">
@@ -512,8 +528,7 @@
 <section class="faq-section">
   <div class="section-inner">
     <div class="fade-up" style="text-align:center;max-width:640px;margin:0 auto;">
-      <div class="section-label">Common Questions</div>
-      <h2 class="section-title">FAQs — <span style="color:var(--green)">Abbotsford</span></h2>
+      <h2 class="section-title">Abbotsford FAQs</h2>
     </div>
     <div class="faq-list fade-up">
       <div class="faq-item">
@@ -522,7 +537,7 @@
           <div class="faq-icon">+</div>
         </button>
         <div class="faq-a">
-          <p>Yes, including Sumas Prairie and surrounding agricultural communities. We serve all of Abbotsford — from the City Centre and Clearbrook to East Abbotsford and rural properties near the US border.</p>
+          <p>Yes, including Sumas Prairie and surrounding agricultural communities. We serve all of Abbotsford, from the City Centre and Clearbrook to East Abbotsford and rural properties near the US border.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -531,7 +546,7 @@
           <div class="faq-icon">+</div>
         </button>
         <div class="faq-a">
-          <p>Yes — Abbotsford's wet winters and warm summers create ideal conditions for moss and algae growth on roofs and exterior surfaces. We recommend annual roof washing to prevent costly damage to shingles and fascia boards.</p>
+          <p>Yes, Abbotsford's wet winters and warm summers create ideal conditions for moss and algae growth on roofs and exterior surfaces. We recommend annual roof washing to prevent costly damage to shingles and fascia boards.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -540,7 +555,7 @@
           <div class="faq-icon">+</div>
         </button>
         <div class="faq-a">
-          <p>Yes, we use low-pressure soft washing that's safe for all exterior cladding types common in Abbotsford — including stucco, Hardie board, vinyl siding, and wood. Our solutions won't damage painted surfaces or cause water intrusion.</p>
+          <p>Yes, we use low-pressure soft washing that's safe for all exterior cladding types common in Abbotsford, including stucco, Hardie board, vinyl siding, and wood. Our solutions won't damage painted surfaces or cause water intrusion.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -561,20 +576,19 @@
 <!-- Nearby Areas -->
 <section style="padding:72px 0;background:var(--charcoal);border-top:1px solid rgba(76,187,23,0.08);">
   <div style="max-width:1200px;margin:0 auto;padding:0 40px;">
-    <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--lime);margin-bottom:12px;font-family:'Inter',sans-serif;">We Also Serve</p>
     <h2 style="font-family:'Anton',sans-serif;font-size:clamp(24px,3vw,38px);letter-spacing:-0.01em;text-transform:uppercase;color:#fff;margin-bottom:32px;">Nearby Service Areas</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;">
       <a href="/areas/langley/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Langley</span>
       </a>      <a href="/areas/mission/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Mission</span>
       </a>      <a href="/areas/chilliwack/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Chilliwack</span>
       </a>      <a href="/areas/maple-ridge/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Maple Ridge</span>
       </a>    </div>
   </div>
@@ -583,8 +597,7 @@
   <div class="cta-bg"></div>
   <div class="section-inner">
     <div class="cta-content fade-up">
-      <div class="section-label" style="justify-content:center;margin-bottom:24px;">Ready To Start?</div>
-      <h2 class="cta-title">Serving<br/><span class="green-glow">Abbotsford</span><br/>Today</h2>
+      <h2 class="cta-title">Serving<br/>Abbotsford<br/>Today</h2>
       <a href="tel:+12364731857" class="cta-phone">(236) 473-1857</a>
       <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;">
         <a href="tel:+12364731857" class="btn-primary">Call Now</a>

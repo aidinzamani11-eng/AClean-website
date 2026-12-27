@@ -25,7 +25,7 @@
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://www.goaclean.com/areas/mission/"/>
 <meta property="og:site_name" content="AClean"/>
-<meta property="og:title" content="Exterior Cleaning Mission BC | AClean — Window Cleaning, Roof Washing & More"/>
+<meta property="og:title" content="Exterior Cleaning Mission BC | AClean, Window Cleaning, Roof Washing & More"/>
 <meta property="og:description" content="Professional exterior cleaning in Mission BC. Window cleaning, roof washing, gutter cleaning, pressure washing & soft washing. Fully insured, WorkSafeBC registered. Free quotes."/>
 <meta property="og:image" content="https://www.goaclean.com/brand_assets/aclean-og.png"/>
 <meta property="og:locale" content="en_CA"/>
@@ -47,7 +47,7 @@
     {
       "@type": "LocalBusiness",
       "@id": "https://www.goaclean.com/#business",
-      "name": "AClean — Mission BC",
+      "name": "AClean, Mission BC",
       "image": "https://www.goaclean.com/brand_assets/aclean-logo-square.png",
       "url": "https://www.goaclean.com/areas/mission/",
       "telephone": "+12364731857",
@@ -140,7 +140,7 @@
           "name": "How often should Mission homeowners clean their gutters?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Twice yearly — once in late spring and once after the fall leaves drop. Mission's tall trees create heavy debris buildup each season. Neglected gutters in Mission can overflow and cause fascia rot, foundation pooling, and landscaping erosion."
+            "text": "Twice yearly, once in late spring and once after the fall leaves drop. Mission's tall trees create heavy debris buildup each season. Neglected gutters in Mission can overflow and cause fascia rot, foundation pooling, and landscaping erosion."
           }
         }
       ]
@@ -291,28 +291,48 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
 @keyframes navRGB{to{background-position:300% 0;}}
 @media (max-width: 768px){ .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: rgba(10,10,10,0.97); padding: 20px; gap: 20px; border-top: 1px solid rgba(255,255,255,0.08); } }
 </style>
+<style>
+/* Clean-up pass: matches the homepage. Line icons, solid buttons, one-colour headings, sentence-case labels. */
+html{font-synthesis-weight:none}
+.ic{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.2em;flex-shrink:0;color:var(--green)}
+.btn-primary .ic,.btn-outline .ic,.nav-phone .ic,.cta-phone .ic,.nav-call .ic{color:inherit}
+.stars-row{color:#FFC83D;letter-spacing:2px}
+.btn-primary{background:var(--green)!important;color:#000;box-shadow:none!important;border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.btn-primary::after{display:none}
+.btn-primary:hover{background:var(--lime)!important;box-shadow:none!important;transform:translateY(-1px)}
+.btn-primary:active{background:var(--green)!important;transform:none}
+.btn-primary:focus-visible,.btn-outline:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-outline{border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.nav-links a{text-transform:none;letter-spacing:.01em;font-size:.92rem}
+.trust-item,.stats-label,.hero-badge,.hero-eyebrow,.ba-corner-label,.footer-col-title{text-transform:none;letter-spacing:.01em;font-size:.85rem}
+.hero-eyebrow .dot{animation:none}
+.ba-handle-knob{background:var(--green)!important;box-shadow:0 2px 8px rgba(0,0,0,.5)!important}
+.ba-single{grid-template-columns:minmax(0,760px)!important}
+.benefits-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.benefits-visual::before{display:none}
+</style>
 </head>
 <body>
 
 <!-- TRUST TICKER -->
 <div class="trust-ticker" aria-hidden="true">
   <div class="trust-track">
-    <span class="trust-item"><span class="ti">✅</span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🛡️</span>Fully Insured — $5M</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">📍</span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⭐</span>5-Star Rated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">💬</span>Free Quotes — Fast Response</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🏔️</span>Fraser Valley Based</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🔒</span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⚡</span>Same-Week Booking</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">✅</span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🛡️</span>Fully Insured — $5M</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">📍</span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⭐</span>5-Star Rated</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">💬</span>Free Quotes — Fast Response</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🏔️</span>Fraser Valley Based</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">🔒</span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
-    <span class="trust-item"><span class="ti">⚡</span>Same-Week Booking</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></span>Fraser Valley Based</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lock"/></svg></span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Locally Owned &amp; Operated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></span>Fraser Valley Based</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lock"/></svg></span>Satisfaction Guaranteed</span><span class="trust-sep">◆</span>
+    <span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">◆</span>
   </div>
 </div>
 
@@ -325,33 +345,33 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
     <div class="nav-dropdown">
       <a href="/services/">Services</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/window-cleaning/"><span class="ddicon">🪟</span>Window Cleaning</a>
-        <a href="/services/exterior-window-cleaning/"><span class="ddicon">🪟</span>Exterior Window Cleaning</a>
-        <a href="/services/interior-window-cleaning/"><span class="ddicon">🏠</span>Interior Window Cleaning</a>
-        <a href="/services/screen-cleaning/"><span class="ddicon">🔲</span>Screen Cleaning</a>
-        <a href="/services/track-detailing/"><span class="ddicon">🔧</span>Track Detailing</a>
-        <a href="/services/solar-panel-cleaning/"><span class="ddicon">☀️</span>Solar Panel Cleaning</a>
+        <a href="/services/window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Window Cleaning</a>
+        <a href="/services/exterior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Exterior Window Cleaning</a>
+        <a href="/services/interior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Interior Window Cleaning</a>
+        <a href="/services/screen-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#grid-2x2"/></svg></span>Screen Cleaning</a>
+        <a href="/services/track-detailing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#wrench"/></svg></span>Track Detailing</a>
+        <a href="/services/solar-panel-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#sun"/></svg></span>Solar Panel Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/gutter-cleaning/"><span class="ddicon">🍃</span>Gutter Cleaning</a>
-        <a href="/services/roof-washing/"><span class="ddicon">🏠</span>Roof Washing</a>
-        <a href="/services/house-washing/"><span class="ddicon">🏡</span>House Washing</a>
-        <a href="/services/soft-washing/"><span class="ddicon">🌊</span>Soft Washing</a>
-        <a href="/services/pressure-washing/"><span class="ddicon">⚡</span>Pressure Washing</a>
+        <a href="/services/gutter-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>Gutter Cleaning</a>
+        <a href="/services/roof-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Roof Washing</a>
+        <a href="/services/house-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>House Washing</a>
+        <a href="/services/soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>Soft Washing</a>
+        <a href="/services/pressure-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Pressure Washing</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/permanent-led-lighting/"><span class="ddicon">💡</span>Permanent LED Lighting</a>
+        <a href="/services/permanent-led-lighting/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lightbulb"/></svg></span>Permanent LED Lighting</a>
       </div>
     </div>
     <div class="nav-dropdown">
       <a href="/services/commercial-window-cleaning/">Commercial</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/commercial-window-cleaning/"><span class="ddicon">🪟</span>Commercial Window Cleaning</a>
-        <a href="/services/commercial-power-washing/"><span class="ddicon">⚡</span>Commercial Power Washing</a>
-        <a href="/services/storefront-cleaning/"><span class="ddicon">🏪</span>Storefront Cleaning</a>
-        <a href="/services/building-soft-washing/"><span class="ddicon">🏗️</span>Building Soft Washing</a>
-        <a href="/services/parking-lot-cleaning/"><span class="ddicon">🅿️</span>Parking Lot Cleaning</a>
-        <a href="/services/gas-station-cleaning/"><span class="ddicon">⛽</span>Gas Station Cleaning</a>
+        <a href="/services/commercial-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Commercial Window Cleaning</a>
+        <a href="/services/commercial-power-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Commercial Power Washing</a>
+        <a href="/services/storefront-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#store"/></svg></span>Storefront Cleaning</a>
+        <a href="/services/building-soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building"/></svg></span>Building Soft Washing</a>
+        <a href="/services/parking-lot-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#square-parking"/></svg></span>Parking Lot Cleaning</a>
+        <a href="/services/gas-station-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#fuel"/></svg></span>Gas Station Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon">🏢</span>All Commercial Services</a>
+        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></span>All Commercial Services</a>
       </div>
     </div>
     <a href="/#reviews">Reviews</a>
@@ -359,7 +379,7 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
     <a href="/contact/">Contact</a>
   </div>
   <div class="nav-cta">
-    <a href="tel:+12364731857" class="nav-phone">📞 (236) 473-1857</a>
+    <a href="tel:+12364731857" class="nav-phone"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> (236) 473-1857</a>
   </div>
   <button class="mobile-menu-btn" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -382,17 +402,17 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
       <span>Mission</span>
     </nav>
     <div class="hero-eyebrow"><span class="dot"></span>Serving Mission, BC</div>
-    <h1 class="area-hero-title">Exterior Cleaning<br/><span class="green">Mission</span></h1>
-    <p class="area-hero-sub">Trusted exterior cleaning for Mission homes and properties. From Hatzic to Silverdale — delivering spotless results across the Fraser River's north bank.</p>
+    <h1 class="area-hero-title">Exterior Cleaning<br/>Mission</h1>
+    <p class="area-hero-sub">Trusted exterior cleaning for Mission homes and properties. From Hatzic to Silverdale, delivering spotless results across the Fraser River's north bank.</p>
     <div class="hero-actions">
       <a href="/contact/" class="btn-primary">Get a Free Quote</a>
-      <a href="tel:+12364731857" class="btn-outline">📞 Call (236) 473-1857</a>
+      <a href="tel:+12364731857" class="btn-outline"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> Call (236) 473-1857</a>
     </div>
     <div class="hero-badges">
-      <div class="hero-badge"><span class="icon">✅</span>WorkSafeBC Registered</div>
-      <div class="hero-badge"><span class="icon">🛡️</span>$5M Fully Insured</div>
-      <div class="hero-badge"><span class="icon">⭐</span>5-Star Rated</div>
-      <div class="hero-badge"><span class="icon">⚡</span>Same-Week Booking</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>$5M Fully Insured</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</div>
+      <div class="hero-badge"><span class="icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</div>
     </div>
   </div>
 </section>
@@ -401,38 +421,37 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
 <section class="services-section">
   <div class="section-inner">
     <div class="fade-up">
-      <p class="section-label">What We Do in Mission</p>
       <h2 class="section-title">Our Services in<br/>Mission BC</h2>
-      <p class="section-desc">From Fraser River valley moisture to heavy tree debris — our Mission exterior cleaning services tackle every challenge the local climate brings.</p>
+      <p class="section-desc">From Fraser River valley moisture to heavy tree debris, our Mission exterior cleaning services tackle every challenge the local climate brings.</p>
     </div>
     <div class="services-grid">
       <a href="/services/window-cleaning/mission/" class="service-card fade-up">
-        <span class="svc-icon">🪟</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>
         <div class="svc-name">Window Cleaning</div>
-        <p class="svc-desc">Crystal-clear windows for Mission homes and businesses. Streak-free results using pure water and traditional methods — both interior and exterior.</p>
+        <p class="svc-desc">Crystal-clear windows for Mission homes and businesses. Streak-free results using pure water and traditional methods, both interior and exterior.</p>
       </a>
       <a href="/services/roof-washing/" class="service-card fade-up">
-        <span class="svc-icon">🏠</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>
         <div class="svc-name">Roof Washing</div>
         <p class="svc-desc">Mission's damp Fraser Valley climate breeds moss and algae fast. Our low-pressure soft wash treatment safely removes growth and protects your roof long-term.</p>
       </a>
       <a href="/services/house-washing/" class="service-card fade-up">
-        <span class="svc-icon">🏡</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>
         <div class="svc-name">House Washing</div>
-        <p class="svc-desc">Full exterior house washing for Mission properties — removing mould, algae, and grime from siding, soffits, trim, and more.</p>
+        <p class="svc-desc">Full exterior house washing for Mission properties, removing mould, algae, and grime from siding, soffits, trim, and more.</p>
       </a>
       <a href="/services/gutter-cleaning/mission/" class="service-card fade-up">
-        <span class="svc-icon">🍃</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>
         <div class="svc-name">Gutter Cleaning</div>
         <p class="svc-desc">Mission's mature trees pack gutters with debris every season. We clear, flush, and inspect your gutters to protect fascia and foundations.</p>
       </a>
       <a href="/services/soft-washing/mission/" class="service-card fade-up">
-        <span class="svc-icon">🌊</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>
         <div class="svc-name">Soft Washing</div>
-        <p class="svc-desc">Low-pressure, biodegradable solution washing for delicate surfaces — perfect for Mission's older homes, cedar fences, and painted wood siding.</p>
+        <p class="svc-desc">Low-pressure, biodegradable solution washing for delicate surfaces, perfect for Mission's older homes, cedar fences, and painted wood siding.</p>
       </a>
       <a href="/services/pressure-washing/" class="service-card fade-up">
-        <span class="svc-icon">⚡</span>
+        <span class="svc-icon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>
         <div class="svc-name">Pressure Washing</div>
         <p class="svc-desc">High-power pressure washing for driveways, walkways, patios, and parking surfaces across Mission. We restore concrete and paving to near-new condition.</p>
       </a>
@@ -443,7 +462,7 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
 <!-- LOCAL SERVICE DETAIL -->
 <section style="padding:0 0 100px;">
   <div class="section-inner">
-    <h2 class="section-title fade-up" style="max-width:900px;">Roof, Gutter and House Washing in <span style="color:var(--green)">Mission</span></h2>
+    <h2 class="section-title fade-up" style="max-width:900px;">Roof, Gutter and House Washing in Mission</h2>
     <div class="local-detail-grid fade-up">
       <div style="background:var(--elevated);border:1px solid rgba(76,187,23,0.15);border-radius:18px;padding:28px 24px;">
         <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:0.04em;color:#fff;margin-bottom:8px;">Roof Cleaning and Moss Removal in Mission</h3>
@@ -470,9 +489,8 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
 <section class="neighborhoods-section">
   <div class="section-inner">
     <div class="fade-up">
-      <p class="section-label">Coverage Area</p>
       <h2 class="section-title">Mission Neighbourhoods<br/>We Serve</h2>
-      <p class="section-desc">We cover all communities across Mission — from the city centre to rural properties along the valley.</p>
+      <p class="section-desc">We cover all communities across Mission, from the city centre to rural properties along the valley.</p>
     </div>
     <div class="neighborhoods-grid fade-up">
       <div class="neighborhood-chip">Mission City Centre</div>
@@ -491,7 +509,6 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
 <section class="faq-section">
   <div class="section-inner">
     <div class="fade-up" style="text-align:center;">
-      <p class="section-label" style="justify-content:center;">Mission FAQ</p>
       <h2 class="section-title">Common Questions About<br/>Exterior Cleaning in Mission</h2>
     </div>
     <div class="faq-list">
@@ -519,7 +536,7 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-a" role="region">
-          <p>Absolutely. We work on all property types in Mission including rural acreages and multi-building properties. We bring all necessary equipment and are fully self-sufficient on larger rural sites — no city water hookup required.</p>
+          <p>Absolutely. We work on all property types in Mission including rural acreages and multi-building properties. We bring all necessary equipment and are fully self-sufficient on larger rural sites. No city water hookup required.</p>
         </div>
       </div>
       <div class="faq-item fade-up">
@@ -528,7 +545,7 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-a" role="region">
-          <p>Twice yearly — once in late spring and once after the fall leaves drop. Mission's tall trees create heavy debris buildup each season. Neglected gutters in Mission can overflow and cause fascia rot, foundation pooling, and landscaping erosion.</p>
+          <p>Twice yearly, once in late spring and once after the fall leaves drop. Mission's tall trees create heavy debris buildup each season. Neglected gutters in Mission can overflow and cause fascia rot, foundation pooling, and landscaping erosion.</p>
         </div>
       </div>
     </div>
@@ -540,20 +557,19 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
 <!-- Nearby Areas -->
 <section style="padding:72px 0;background:var(--charcoal);border-top:1px solid rgba(76,187,23,0.08);">
   <div style="max-width:1200px;margin:0 auto;padding:0 40px;">
-    <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--lime);margin-bottom:12px;font-family:'Inter',sans-serif;">We Also Serve</p>
     <h2 style="font-family:'Anton',sans-serif;font-size:clamp(24px,3vw,38px);letter-spacing:-0.01em;text-transform:uppercase;color:#fff;margin-bottom:32px;">Nearby Service Areas</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;">
       <a href="/areas/abbotsford/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Abbotsford</span>
       </a>      <a href="/areas/langley/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Langley</span>
       </a>      <a href="/areas/maple-ridge/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Maple Ridge</span>
       </a>      <a href="/areas/chilliwack/" style="display:flex;align-items:center;gap:12px;padding:18px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <span style="font-size:1rem;color:var(--lime);">📍</span>
+        <span style="font-size:1rem;color:var(--lime);"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>
         <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:0.05em;color:#fff;">Chilliwack</span>
       </a>    </div>
   </div>
@@ -562,9 +578,8 @@ body.js-ready .fade-up.visible { opacity:1; transform:translateY(0); }
   <div class="cta-bg"></div>
   <div class="section-inner">
     <div class="cta-content fade-up">
-      <p class="section-label" style="justify-content:center;margin-bottom:24px;">Ready to Book?</p>
-      <h2 class="cta-title">Get Your Mission Home<br/><span class="green-glow">Looking Its Best</span></h2>
-      <a href="tel:+12364731857" class="cta-phone">📞 (236) 473-1857</a>
+      <h2 class="cta-title">Get Your Mission Home<br/>Looking Its Best</h2>
+      <a href="tel:+12364731857" class="cta-phone"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> (236) 473-1857</a>
       <p style="color:rgba(255,255,255,0.45);font-size:0.9rem;margin-bottom:32px;line-height:1.6;">Free quotes. Fast response. Same-week booking available across Mission BC.</p>
       <div style="display:flex;align-items:center;gap:16px;justify-content:center;flex-wrap:wrap;">
         <a href="/contact/" class="btn-primary">Request a Free Quote</a>

@@ -328,10 +328,30 @@
 @keyframes navRGB{to{background-position:300% 0;}}
 @media (max-width: 768px){ .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: rgba(10,10,10,0.97); padding: 20px; gap: 20px; border-top: 1px solid rgba(255,255,255,0.08); } }
 </style>
+<style>
+/* Clean-up pass: matches the homepage. Line icons, solid buttons, one-colour headings, sentence-case labels. */
+html{font-synthesis-weight:none}
+.ic{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.2em;flex-shrink:0;color:var(--green)}
+.btn-primary .ic,.btn-outline .ic,.nav-phone .ic,.cta-phone .ic,.nav-call .ic{color:inherit}
+.stars-row{color:#FFC83D;letter-spacing:2px}
+.btn-primary{background:var(--green)!important;color:#000;box-shadow:none!important;border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.btn-primary::after{display:none}
+.btn-primary:hover{background:var(--lime)!important;box-shadow:none!important;transform:translateY(-1px)}
+.btn-primary:active{background:var(--green)!important;transform:none}
+.btn-primary:focus-visible,.btn-outline:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-outline{border-radius:8px;text-transform:none;letter-spacing:.01em;font-size:1rem}
+.nav-links a{text-transform:none;letter-spacing:.01em;font-size:.92rem}
+.trust-item,.stats-label,.hero-badge,.hero-eyebrow,.ba-corner-label,.footer-col-title{text-transform:none;letter-spacing:.01em;font-size:.85rem}
+.hero-eyebrow .dot{animation:none}
+.ba-handle-knob{background:var(--green)!important;box-shadow:0 2px 8px rgba(0,0,0,.5)!important}
+.ba-single{grid-template-columns:minmax(0,760px)!important}
+.benefits-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.benefits-visual::before{display:none}
+</style>
 </head>
 <body>
 
-<div class="trust-ticker" aria-hidden="true"><div class="trust-track"><span class="trust-item"><span class="ti">&#x2705;</span>WorkSafeBC Registered</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x1F6E1;&#xFE0F;</span>Fully Insured &mdash; $5M</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x1F4CD;</span>Locally Owned &amp; Operated</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x2B50;</span>5-Star Rated</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x1F4AC;</span>Free Quotes &mdash; Fast Response</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x1F3D4;&#xFE0F;</span>Fraser Valley Based</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x1F512;</span>Satisfaction Guaranteed</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x26A1;</span>Same-Week Booking</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x2705;</span>WorkSafeBC Registered</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x1F6E1;&#xFE0F;</span>Fully Insured &mdash; $5M</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x1F4CD;</span>Locally Owned &amp; Operated</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x2B50;</span>5-Star Rated</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x1F4AC;</span>Free Quotes &mdash; Fast Response</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x1F3D4;&#xFE0F;</span>Fraser Valley Based</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x1F512;</span>Satisfaction Guaranteed</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti">&#x26A1;</span>Same-Week Booking</span><span class="trust-sep">&#9670;</span></div></div>
+<div class="trust-ticker" aria-hidden="true"><div class="trust-track"><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Locally Owned &amp; Operated</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></span>Fraser Valley Based</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lock"/></svg></span>Satisfaction Guaranteed</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#circle-check"/></svg></span>WorkSafeBC Registered</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#shield-check"/></svg></span>Fully Insured, $5M</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#map-pin"/></svg></span>Locally Owned &amp; Operated</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#star"/></svg></span>5-Star Rated</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#message-circle"/></svg></span>Free Quotes, Fast Response</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#mountain"/></svg></span>Fraser Valley Based</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lock"/></svg></span>Satisfaction Guaranteed</span><span class="trust-sep">&#9670;</span><span class="trust-item"><span class="ti"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Same-Week Booking</span><span class="trust-sep">&#9670;</span></div></div>
 <nav id="navbar">
   <a href="/" class="nav-logo">
     <img src="/brand_assets/aclean-logo-white-486.webp" alt="AClean" fetchpriority="high" width="399" height="126"/>
@@ -340,33 +360,33 @@
     <div class="nav-dropdown">
       <a href="/services/">Services</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/window-cleaning/"><span class="ddicon">🪟</span>Window Cleaning</a>
-        <a href="/services/exterior-window-cleaning/"><span class="ddicon">🪟</span>Exterior Window Cleaning</a>
-        <a href="/services/interior-window-cleaning/"><span class="ddicon">🏠</span>Interior Window Cleaning</a>
-        <a href="/services/screen-cleaning/"><span class="ddicon">🔲</span>Screen Cleaning</a>
-        <a href="/services/track-detailing/"><span class="ddicon">🔧</span>Track Detailing</a>
-        <a href="/services/solar-panel-cleaning/"><span class="ddicon">☀️</span>Solar Panel Cleaning</a>
+        <a href="/services/window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Window Cleaning</a>
+        <a href="/services/exterior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Exterior Window Cleaning</a>
+        <a href="/services/interior-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Interior Window Cleaning</a>
+        <a href="/services/screen-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#grid-2x2"/></svg></span>Screen Cleaning</a>
+        <a href="/services/track-detailing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#wrench"/></svg></span>Track Detailing</a>
+        <a href="/services/solar-panel-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#sun"/></svg></span>Solar Panel Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/gutter-cleaning/"><span class="ddicon">🍃</span>Gutter Cleaning</a>
-        <a href="/services/roof-washing/"><span class="ddicon">🏠</span>Roof Washing</a>
-        <a href="/services/house-washing/"><span class="ddicon">🏡</span>House Washing</a>
-        <a href="/services/soft-washing/"><span class="ddicon">🌊</span>Soft Washing</a>
-        <a href="/services/pressure-washing/"><span class="ddicon">⚡</span>Pressure Washing</a>
+        <a href="/services/gutter-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>Gutter Cleaning</a>
+        <a href="/services/roof-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Roof Washing</a>
+        <a href="/services/house-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>House Washing</a>
+        <a href="/services/soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>Soft Washing</a>
+        <a href="/services/pressure-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Pressure Washing</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/permanent-led-lighting/"><span class="ddicon">💡</span>Permanent LED Lighting</a>
+        <a href="/services/permanent-led-lighting/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lightbulb"/></svg></span>Permanent LED Lighting</a>
       </div>
     </div>
     <div class="nav-dropdown">
       <a href="/services/commercial-window-cleaning/">Commercial</a>
       <div class="nav-dropdown-menu">
-        <a href="/services/commercial-window-cleaning/"><span class="ddicon">🪟</span>Commercial Window Cleaning</a>
-        <a href="/services/commercial-power-washing/"><span class="ddicon">⚡</span>Commercial Power Washing</a>
-        <a href="/services/storefront-cleaning/"><span class="ddicon">🏪</span>Storefront Cleaning</a>
-        <a href="/services/building-soft-washing/"><span class="ddicon">🏗️</span>Building Soft Washing</a>
-        <a href="/services/parking-lot-cleaning/"><span class="ddicon">🅿️</span>Parking Lot Cleaning</a>
-        <a href="/services/gas-station-cleaning/"><span class="ddicon">⛽</span>Gas Station Cleaning</a>
+        <a href="/services/commercial-window-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#app-window"/></svg></span>Commercial Window Cleaning</a>
+        <a href="/services/commercial-power-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Commercial Power Washing</a>
+        <a href="/services/storefront-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#store"/></svg></span>Storefront Cleaning</a>
+        <a href="/services/building-soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building"/></svg></span>Building Soft Washing</a>
+        <a href="/services/parking-lot-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#square-parking"/></svg></span>Parking Lot Cleaning</a>
+        <a href="/services/gas-station-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#fuel"/></svg></span>Gas Station Cleaning</a>
         <div class="nav-dropdown-divider"></div>
-        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon">🏢</span>All Commercial Services</a>
+        <a href="/services/commercial-exterior-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></span>All Commercial Services</a>
       </div>
     </div>
     <a href="/#reviews">Reviews</a>
@@ -374,7 +394,7 @@
     <a href="/contact/">Contact</a>
   </div>
   <div class="nav-cta">
-    <a href="tel:+12364731857" class="nav-phone">📞 (236) 473-1857</a>
+    <a href="tel:+12364731857" class="nav-phone"><svg class="ic" aria-hidden="true"><use href="/icons.svg#phone"/></svg> (236) 473-1857</a>
   </div>
   <button class="mobile-menu-btn" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -399,7 +419,7 @@
     <h1 class="led-hero-title"><span class="led-hero-word">Professional</span>Permanent <span class="rgb-text">Lighting</span></h1>
     <div class="led-hero-sub2">Year-Round Beauty. <span style="color:var(--lime);">Zero Hassle.</span></div>
     <div class="hero-actions">
-      <a href="https://www.zlighting.ca/?ref=aclean" class="btn-primary btn-instant">Visit Z Lighting &rarr;</a>
+      <a href="https://www.zlighting.ca/?ref=aclean" class="btn-primary btn-instant">Visit Z Lighting</a>
       <a href="tel:+16042001354" class="btn-outline">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .82h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
         Call Z Lighting
@@ -447,7 +467,7 @@
     <div class="fade-up" style="text-align:center; max-width:660px; margin:0 auto;">
       <div class="section-label" style="justify-content:center;">Tap. Transform.</div>
       <h2 class="section-title">One System. <span style="color:var(--green);">Every Occasion.</span></h2>
-      <p class="section-desc" style="margin:12px auto 0; max-width:100%;">Your entire roofline, any colour &mdash; changed in a single tap. Try it right here.</p>
+      <p class="section-desc" style="margin:12px auto 0; max-width:100%;">Your entire roofline, any colour, changed in a single tap. Try it right here.</p>
     </div>
     <div class="scene-wrap">
       <div class="scene-stage fade-up" id="sceneStage">
@@ -477,7 +497,7 @@
           <button class="scene-btn" data-scene="gameday"><span class="swatch" style="color:#2ca3ff;background:#2ca3ff;"></span>Game Day</button>
           <button class="scene-btn" data-scene="party"><span class="swatch" style="color:#a24bff;background:#a24bff;"></span>Party Mode</button>
         </div>
-        <p class="scene-hint">Real installs are controlled from the free mobile app &mdash; this is just a taste of the range.</p>
+        <p class="scene-hint">Real installs are controlled from the free mobile app. This is just a taste of the range.</p>
       </div>
     </div>
   </div>
@@ -492,7 +512,7 @@
       <p style="color:rgba(255,255,255,0.65); margin-top:14px; max-width:560px; line-height:1.65;">AClean sticks to cleaning. Permanent lighting has its own team at Z Lighting, with the same Prairie Lighting Pro Series system, free walk-throughs and fixed quotes. Try the colours on a real house, see recent installs and book your quote on their site.</p>
     </div>
     <div class="handoff-actions">
-      <a href="https://www.zlighting.ca/?ref=aclean" class="btn-primary" style="font-size:1rem; padding:18px 40px;">Go to zlighting.ca &rarr;</a>
+      <a href="https://www.zlighting.ca/?ref=aclean" class="btn-primary" style="font-size:1rem; padding:18px 40px;">Go to zlighting.ca</a>
       <a href="tel:+16042001354" class="handoff-phone">(604) 200-1354</a>
       <a href="https://www.zlighting.ca/permanent-led-lighting/?ref=aclean" class="handoff-phone handoff-areas">See the cities Z Lighting serves</a>
     </div>
@@ -534,22 +554,22 @@
     <h2 style="font-family:'Anton',sans-serif; font-size:clamp(26px,3.5vw,40px); letter-spacing:-0.01em; text-transform:uppercase; color:#fff; margin-bottom:36px;">Related Services</h2>
     <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px;">
       <a href="/services/commercial-exterior-cleaning/" style="display:block; padding:24px 20px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.07); border-radius:12px; text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <div style="font-size:1.5rem; margin-bottom:10px;">&#127970;</div>
+        <div style="font-size:1.5rem; margin-bottom:10px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></div>
         <div style="font-family:'Bebas Neue',sans-serif; font-size:1.1rem; letter-spacing:0.05em; color:#fff; margin-bottom:6px;">Commercial Exterior Cleaning</div>
         <div style="font-size:0.78rem; color:rgba(255,255,255,0.4); font-family:'Inter',sans-serif; line-height:1.5;">Full building exterior clean</div>
       </a>
       <a href="/services/house-washing/" style="display:block; padding:24px 20px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.07); border-radius:12px; text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <div style="font-size:1.5rem; margin-bottom:10px;">&#128167;</div>
+        <div style="font-size:1.5rem; margin-bottom:10px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#droplets"/></svg></div>
         <div style="font-family:'Bebas Neue',sans-serif; font-size:1.1rem; letter-spacing:0.05em; color:#fff; margin-bottom:6px;">House Washing</div>
         <div style="font-size:0.78rem; color:rgba(255,255,255,0.4); font-family:'Inter',sans-serif; line-height:1.5;">Full exterior soft-wash clean</div>
       </a>
       <a href="/services/window-cleaning/" style="display:block; padding:24px 20px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.07); border-radius:12px; text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <div style="font-size:1.5rem; margin-bottom:10px;">&#129003;</div>
+        <div style="font-size:1.5rem; margin-bottom:10px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#brick-wall"/></svg></div>
         <div style="font-family:'Bebas Neue',sans-serif; font-size:1.1rem; letter-spacing:0.05em; color:#fff; margin-bottom:6px;">Window Cleaning</div>
         <div style="font-size:0.78rem; color:rgba(255,255,255,0.4); font-family:'Inter',sans-serif; line-height:1.5;">Crystal-clear inside &amp; out</div>
       </a>
       <a href="/services/roof-washing/" style="display:block; padding:24px 20px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.07); border-radius:12px; text-decoration:none;" onmouseover="this.style.borderColor='rgba(76,187,23,0.4)';this.style.background='rgba(76,187,23,0.05)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.background='rgba(255,255,255,0.03)'">
-        <div style="font-size:1.5rem; margin-bottom:10px;">&#127968;</div>
+        <div style="font-size:1.5rem; margin-bottom:10px;"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></div>
         <div style="font-family:'Bebas Neue',sans-serif; font-size:1.1rem; letter-spacing:0.05em; color:#fff; margin-bottom:6px;">Roof Washing</div>
         <div style="font-size:0.78rem; color:rgba(255,255,255,0.4); font-family:'Inter',sans-serif; line-height:1.5;">Soft-wash moss &amp; algae removal</div>
       </a>
@@ -563,7 +583,7 @@
   <div class="section-inner">
     <div class="cta-content fade-up">
       <div class="section-label" style="justify-content:center; margin-bottom:24px;">Ready To Light It Up? Talk To Z Lighting</div>
-      <h2 class="cta-title">Light Up<br/><span class="green-glow">Every Night</span></h2>
+      <h2 class="cta-title">Light Up<br/>Every Night</h2>
       <p class="cta-sub">Prairie Lighting Pro Series permanent LED, professionally installed for Fraser Valley homes by Z Lighting, AClean&rsquo;s sister company. Free walk-through and a fixed quote.</p>
       <a href="tel:+16042001354" class="cta-phone">(604) 200-1354</a>
       <div class="cta-actions">
