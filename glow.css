@@ -1,5 +1,7 @@
 /* ============================================================
    AClean — LED / Glow Enhancement Layer
+   NOTE: every page now carries a minified copy of this file inline
+   (faster first paint). Editing this file alone changes nothing.
    Shared across all pages. Loaded AFTER each page's inline <style>,
    so equal-specificity rules here win intentionally.
    Built entirely from the existing brand green/lime.

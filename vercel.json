@@ -129,6 +129,31 @@
       "source": "/services/permanent-led-lighting/instant-quote/",
       "destination": "https://www.zlighting.ca/contact/?ref=aclean",
       "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*/index.html",
+      "destination": "/:path*/",
+      "permanent": true
+    },
+    {
+      "source": "/:a(services|areas|careers|contact|privacy-policy|terms-of-service)",
+      "destination": "/:a/",
+      "permanent": true
+    },
+    {
+      "source": "/:a(services|areas)/:b([a-z0-9-]+)",
+      "destination": "/:a/:b/",
+      "permanent": true
+    },
+    {
+      "source": "/services/:a([a-z0-9-]+)/:b([a-z0-9-]+)",
+      "destination": "/services/:a/:b/",
+      "permanent": true
     }
   ],
   "headers": [

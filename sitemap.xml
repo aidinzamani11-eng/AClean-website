@@ -6,15 +6,29 @@
 
   <!-- Homepage -->
   <url>
-    <loc>https://goaclean.com/</loc>
+    <loc>https://www.goaclean.com/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 
+  <!-- Hub pages -->
+  <url>
+    <loc>https://www.goaclean.com/services/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.goaclean.com/areas/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Careers -->
   <url>
-    <loc>https://goaclean.com/careers/</loc>
+    <loc>https://www.goaclean.com/careers/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -22,121 +36,121 @@
 
   <!-- Service pages -->
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/exterior-window-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/exterior-window-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/interior-window-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/interior-window-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/pure-water-window-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/pure-water-window-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/screen-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/screen-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/track-detailing/</loc>
+    <loc>https://www.goaclean.com/services/track-detailing/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/roof-washing/</loc>
+    <loc>https://www.goaclean.com/services/roof-washing/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/house-washing/</loc>
+    <loc>https://www.goaclean.com/services/house-washing/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/pressure-washing/</loc>
+    <loc>https://www.goaclean.com/services/pressure-washing/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/solar-panel-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/solar-panel-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/commercial-exterior-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/commercial-exterior-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/commercial-window-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/commercial-window-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/commercial-power-washing/</loc>
+    <loc>https://www.goaclean.com/services/commercial-power-washing/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/storefront-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/storefront-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/parking-lot-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/parking-lot-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gas-station-cleaning/</loc>
+    <loc>https://www.goaclean.com/services/gas-station-cleaning/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/building-soft-washing/</loc>
+    <loc>https://www.goaclean.com/services/building-soft-washing/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/permanent-led-lighting/</loc>
+    <loc>https://www.goaclean.com/services/permanent-led-lighting/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -144,31 +158,31 @@
 
   <!-- Service + City pages -->
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/chilliwack/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/chilliwack/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/abbotsford/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/abbotsford/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/langley/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/langley/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/roof-washing/chilliwack/</loc>
+    <loc>https://www.goaclean.com/services/roof-washing/chilliwack/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/langley/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/langley/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -176,67 +190,67 @@
 
   <!-- Area pages -->
   <url>
-    <loc>https://goaclean.com/areas/langley/</loc>
+    <loc>https://www.goaclean.com/areas/langley/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/areas/surrey/</loc>
+    <loc>https://www.goaclean.com/areas/surrey/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/areas/cloverdale/</loc>
+    <loc>https://www.goaclean.com/areas/cloverdale/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/areas/abbotsford/</loc>
+    <loc>https://www.goaclean.com/areas/abbotsford/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/areas/chilliwack/</loc>
+    <loc>https://www.goaclean.com/areas/chilliwack/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/areas/mission/</loc>
+    <loc>https://www.goaclean.com/areas/mission/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/areas/maple-ridge/</loc>
+    <loc>https://www.goaclean.com/areas/maple-ridge/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/areas/hope/</loc>
+    <loc>https://www.goaclean.com/areas/hope/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/areas/agassiz/</loc>
+    <loc>https://www.goaclean.com/areas/agassiz/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/areas/rosedale/</loc>
+    <loc>https://www.goaclean.com/areas/rosedale/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/areas/cultus-lake/</loc>
+    <loc>https://www.goaclean.com/areas/cultus-lake/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -244,182 +258,182 @@
 
   <!-- Contact -->
   <url>
-    <loc>https://goaclean.com/contact/</loc>
+    <loc>https://www.goaclean.com/contact/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/agassiz/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/agassiz/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/cloverdale/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/cloverdale/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/cultus-lake/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/cultus-lake/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/hope/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/hope/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/maple-ridge/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/maple-ridge/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/mission/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/mission/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/rosedale/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/rosedale/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/window-cleaning/surrey/</loc>
+    <loc>https://www.goaclean.com/services/window-cleaning/surrey/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/abbotsford/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/abbotsford/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/agassiz/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/agassiz/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/chilliwack/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/chilliwack/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/cloverdale/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/cloverdale/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/cultus-lake/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/cultus-lake/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/hope/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/hope/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/maple-ridge/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/maple-ridge/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/mission/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/mission/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/rosedale/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/rosedale/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/gutter-cleaning/surrey/</loc>
+    <loc>https://www.goaclean.com/services/gutter-cleaning/surrey/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/abbotsford/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/abbotsford/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/agassiz/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/agassiz/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/chilliwack/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/chilliwack/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/cloverdale/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/cloverdale/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/cultus-lake/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/cultus-lake/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/hope/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/hope/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/langley/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/langley/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/maple-ridge/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/maple-ridge/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/mission/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/mission/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/rosedale/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/rosedale/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://goaclean.com/services/soft-washing/surrey/</loc>
+    <loc>https://www.goaclean.com/services/soft-washing/surrey/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
