@@ -2299,6 +2299,43 @@
 .hero-gbadge:active { transform: translateY(0); }
 .hero-gbadge:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .nav-call, .hero-gbadge { transition: none; } }
+/* Membership plans (AClean Club): white cards, big saving, check / cross perks */
+.mplan-head { text-align: center; max-width: 640px; margin: 0 auto; }
+.mplan-sub { margin: 6px 0 0; color: var(--green); font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.2rem; }
+.mplan-head .section-desc { max-width: 100%; margin: 14px auto 0; }
+.mplan-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 56px auto 0; max-width: 1100px; align-items: stretch; }
+.mplan { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center;
+  background: #fff; color: #111; border-radius: 20px; padding: 40px 32px 32px; border: 2px solid transparent;
+  box-shadow: 0 20px 50px -24px rgba(0,0,0,0.7); }
+.mplan--popular { border-color: var(--green); }
+.mplan-badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--green); color: #000;
+  font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.82rem; padding: 5px 14px; border-radius: 999px; white-space: nowrap; }
+.mplan-name { margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.5rem; color: #2C7A0A; letter-spacing: 0; text-transform: none; }
+.mplan-freq { margin: 6px 0 0; color: #555; font-size: 0.92rem; line-height: 1.4; min-height: 2.6em; }
+.mplan-price { margin: 14px 0 0; font-family: 'Anton', sans-serif; font-size: clamp(2.8rem, 5vw, 3.6rem); line-height: 1; color: #000; text-transform: uppercase; }
+.mplan-per { margin: 6px 0 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.95rem; color: #222; }
+.mplan-perks { list-style: none; margin: 28px 0 32px; padding: 0; width: 100%; text-align: left; display: grid; gap: 14px; }
+.mplan-perks li { display: flex; align-items: center; gap: 12px; font-size: 0.98rem; color: #1a1a1a; }
+.mplan-perks li.mplan-off { color: #8a8a8a; }
+.mplan-perks li { align-items: flex-start; }
+.mplan-perks li > span { display: flex; flex-direction: column; gap: 2px; }
+.mplan-perks strong { font-weight: 700; color: inherit; }
+.mplan-perks small { font-size: 0.85rem; line-height: 1.45; color: #555; }
+.mplan-ic { margin-top: 2px; }
+.mplan-ic { width: 20px; height: 20px; flex-shrink: 0; fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.mplan-ic--yes { stroke: var(--green); }
+.mplan-ic--no { stroke: #d9534f; }
+.mplan-cta { margin-top: auto; width: 100%; padding: 16px 24px; border: 0; border-radius: 999px; background: var(--green); color: #000;
+  font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1rem; cursor: pointer; transition: transform .2s ease, background-color .2s ease; }
+.mplan-cta:hover { background: var(--lime); transform: translateY(-1px); }
+.mplan-cta:active { transform: translateY(0); background: var(--green); }
+.mplan-cta:focus-visible { outline: 3px solid #000; outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 900px) {
+  .mplan-grid { grid-template-columns: 1fr; max-width: 480px; gap: 28px; margin-top: 40px; }
+  .mplan-freq { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .mplan-cta { transition: none; } }
 .svc-card.svc-feature { box-shadow: 0 0 0 1px rgba(255,255,255,0.12), 0 24px 60px -24px rgba(0,0,0,0.8) !important; }
 .svc-feature .svc-overlay, .svc-feature:hover .svc-overlay {
   background: linear-gradient(90deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 40%, rgba(0,0,0,0.15) 75%, rgba(0,0,0,0.05) 100%); }
@@ -2508,7 +2545,7 @@
             <div class="qf-freq">
               <div class="qf-freq-item"><input type="radio" name="frequency" id="fr-q" value="Tri-Annual" checked/><label for="fr-q">Tri-Annual</label></div>
               <div class="qf-freq-item"><input type="radio" name="frequency" id="fr-b" value="Bi-Annual"/><label for="fr-b">Bi-Annual</label></div>
-              <div class="qf-freq-item"><input type="radio" name="frequency" id="fr-m" value="Monthly"/><label for="fr-m">Monthly</label></div>
+              <div class="qf-freq-item"><input type="radio" name="frequency" id="fr-m" value="Quarterly"/><label for="fr-m">Quarterly</label></div>
               <div class="qf-freq-item"><input type="radio" name="frequency" id="fr-o" value="One-Time"/><label for="fr-o">One-Time</label></div>
             </div>
             <div class="qf-nav">
@@ -2574,7 +2611,7 @@
         </div>
       </a>
       <a href="/services/interior-window-cleaning/" class="svc-card wide fade-up">
-        <div class="svc-bg" style="background-image:url('/website pictures/interior windows.webp');background-size:cover;background-position:center;"></div>
+        <div class="svc-bg" style="background-image:url('/website pictures/interior window cleaning job-800.webp');background-size:cover;background-position:65% 42%;"></div>
         <div class="svc-overlay"></div>
         <div class="svc-content">
           <div class="svc-name">Interior Window Cleaning</div>
@@ -2664,46 +2701,51 @@
 <!-- PLANS -->
 <section class="plans-section" id="plans">
   <div class="section-inner">
-    <div class="fade-up" style="text-align:center;max-width:640px;margin:0 auto;">
-      <div class="section-label" style="justify-content:center;">Maintenance Plans</div>
-      <h2 class="section-title">Set It &amp; Forget It.</h2>
-      <p class="section-desc" style="max-width:100%;margin:0 auto;">Pick a cadence — we handle the rest. The more often we clean, the more you save.</p>
+    <div class="mplan-head fade-up">
+      <h2 class="section-title">Set it &amp; forget it</h2>
+      <p class="mplan-sub">with an AClean Club membership</p>
+      <p class="section-desc">Pick how often you want us out. Members get priority booking and perks one-time customers don’t.</p>
     </div>
-    <div class="plans-grid">
-      <div class="plan-card fade-up">
-        <h3 class="plan-freq">Biannual</h3>
-        <div class="plan-save">$50 off each cleaning</div>
-        <div class="plan-desc">Spring + fall cleaning</div>
-        <div class="plan-divider"></div>
-        <ul class="plan-features">
-          <li>Priority scheduling</li>
+    <div class="mplan-grid">
+      <div class="mplan fade-up">
+        <h3 class="mplan-name">Quarterly</h3>
+        <p class="mplan-price">4 visits</p>
+        <p class="mplan-per">a year, one every season</p>
+        <ul class="mplan-perks">
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Priority scheduling</strong><small>Your technician texts you when he’s on the way and again when he arrives.</small></span></li>
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>7-day rain guarantee</strong><small>If rain spots your windows within 7 days, we come back and touch them up free.</small></span></li>
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Pure Water Shield</strong><small>Our deionized-water rinse leaves zero residue, so rain and dirt slide off instead of sticking.</small></span></li>
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Free hard water removal</strong><small>Mineral stains from sprinklers and hard water, removed at no extra cost.</small></span></li>
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Unlimited touch-ups between visits</strong><small>Smudges, bird droppings or a spot we missed? Call us and we’ll come fix it.</small></span></li>
         </ul>
-        <button class="plan-cta">Get Your Quote</button>
+        <button type="button" class="mplan-cta" data-radio="cf-fm">Get your quote</button>
       </div>
-      <div class="plan-card popular fade-up" style="transition-delay:0.1s;">
-        <div class="popular-badge">Most Popular</div>
-        <h3 class="plan-freq">Triannual</h3>
-        <div class="plan-save">$75 off each cleaning</div>
-        <div class="plan-desc">Spring + summer + fall cleaning</div>
-        <div class="plan-divider"></div>
-        <ul class="plan-features">
-          <li>Priority scheduling</li>
-          <li>Free touch-ups between visits</li>
-          <li>Free hard water removal</li>
+      <div class="mplan mplan--popular fade-up" style="transition-delay:0.1s;">
+        <div class="mplan-badge">Most popular</div>
+        <h3 class="mplan-name">Triannual</h3>
+        <p class="mplan-price">3 visits</p>
+        <p class="mplan-per">a year: spring, summer and fall</p>
+        <ul class="mplan-perks">
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Priority scheduling</strong><small>Your technician texts you when he’s on the way and again when he arrives.</small></span></li>
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>7-day rain guarantee</strong><small>If rain spots your windows within 7 days, we come back and touch them up free.</small></span></li>
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Pure Water Shield</strong><small>Our deionized-water rinse leaves zero residue, so rain and dirt slide off instead of sticking.</small></span></li>
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Free hard water removal</strong><small>Mineral stains from sprinklers and hard water, removed at no extra cost.</small></span></li>
+          <li class="mplan-off"><svg class="mplan-ic mplan-ic--no" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span><strong>Unlimited touch-ups between visits</strong><span class="sr-only"> (not included)</span></span></li>
         </ul>
-        <button class="plan-cta">Get Your Quote</button>
+        <button type="button" class="mplan-cta" data-radio="cf-fq">Get your quote</button>
       </div>
-      <div class="plan-card fade-up" style="transition-delay:0.2s;">
-        <h3 class="plan-freq">Monthly</h3>
-        <div class="plan-save">$150 off every visit</div>
-        <div class="plan-desc">Every month, every season</div>
-        <div class="plan-divider"></div>
-        <ul class="plan-features">
-          <li>Priority scheduling</li>
-          <li>Free touch-ups between visits</li>
-          <li>Free hard water removal</li>
+      <div class="mplan fade-up" style="transition-delay:0.2s;">
+        <h3 class="mplan-name">Biannual</h3>
+        <p class="mplan-price">2 visits</p>
+        <p class="mplan-per">a year: spring and fall</p>
+        <ul class="mplan-perks">
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Priority scheduling</strong><small>Your technician texts you when he’s on the way and again when he arrives.</small></span></li>
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>7-day rain guarantee</strong><small>If rain spots your windows within 7 days, we come back and touch them up free.</small></span></li>
+          <li><svg class="mplan-ic mplan-ic--yes" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>Pure Water Shield</strong><small>Our deionized-water rinse leaves zero residue, so rain and dirt slide off instead of sticking.</small></span></li>
+          <li class="mplan-off"><svg class="mplan-ic mplan-ic--no" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span><strong>Free hard water removal</strong><span class="sr-only"> (not included)</span></span></li>
+          <li class="mplan-off"><svg class="mplan-ic mplan-ic--no" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span><strong>Unlimited touch-ups between visits</strong><span class="sr-only"> (not included)</span></span></li>
         </ul>
-        <button class="plan-cta">Get Your Quote</button>
+        <button type="button" class="mplan-cta" data-radio="cf-fb">Get your quote</button>
       </div>
     </div>
   </div>
@@ -2755,118 +2797,6 @@
         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
         Follow @acleanservices
       </a>
-    </div>
-  </div>
-</section>
-
-<!-- BEFORE/AFTER -->
-<section class="before-after-section" id="results">
-  <div class="section-inner">
-    <div class="fade-up">
-      <div class="section-label">Real Results</div>
-      <h2 class="section-title">Before & After</h2>
-      <p class="section-desc">See the difference professional-grade cleaning makes. Drag the slider to reveal the transformation.</p>
-    </div>
-    <div class="ba-grid">
-
-      <!-- Card 1 -->
-      <div class="ba-card fade-up" data-ba-slider>
-        <div class="ba-slider-track">
-          <div class="ba-layer ba-after-layer">
-            <img src="/website pictures/roof wash after.webp" alt="Roof after washing"/>
-          </div>
-          <div class="ba-layer ba-before-layer">
-            <img src="/website pictures/roof wash before.webp" alt="Roof before washing"/>
-          </div>
-          <!-- Static corner labels -->
-          <div class="ba-corner-label ba-corner-before">Before</div>
-          <div class="ba-corner-label ba-corner-after">After</div>
-          <!-- Drag handle -->
-          <div class="ba-handle" style="left:50%">
-            <div class="ba-handle-line"></div>
-            <div class="ba-handle-knob">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
-            </div>
-          </div>
-        </div>
-        <div class="ba-caption">
-          <div class="ba-caption-title">Roof Washing — Moss Removal</div>
-          <div class="ba-caption-loc">Langley, BC · Residential</div>
-        </div>
-      </div>
-
-      <!-- Card 2 -->
-      <div class="ba-card fade-up" style="transition-delay:0.15s;" data-ba-slider>
-        <div class="ba-slider-track">
-          <div class="ba-layer ba-after-layer">
-            <img src="/website pictures/exterior window after.webp" alt="Windows after cleaning"/>
-          </div>
-          <div class="ba-layer ba-before-layer">
-            <img src="/website pictures/exterior window before.webp" alt="Windows before cleaning"/>
-          </div>
-          <div class="ba-corner-label ba-corner-before">Before</div>
-          <div class="ba-corner-label ba-corner-after">After</div>
-          <div class="ba-handle" style="left:50%">
-            <div class="ba-handle-line"></div>
-            <div class="ba-handle-knob">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
-            </div>
-          </div>
-        </div>
-        <div class="ba-caption">
-          <div class="ba-caption-title">Window Cleaning — Full Exterior</div>
-          <div class="ba-caption-loc">Abbotsford, BC · Residential</div>
-        </div>
-      </div>
-
-      <!-- Card 3 — Real driveway photos -->
-      <div class="ba-card fade-up" style="transition-delay:0.1s;" data-ba-slider>
-        <div class="ba-slider-track">
-          <div class="ba-layer ba-after-layer" style="background:#c8b89a;">
-            <img src="/website pictures/after driveway.webp" alt="Driveway after pressure washing"/>
-          </div>
-          <div class="ba-layer ba-before-layer" style="background:#4a4a4a;">
-            <img src="/website pictures/before driveway.webp" alt="Driveway before pressure washing"/>
-          </div>
-          <div class="ba-corner-label ba-corner-before">Before</div>
-          <div class="ba-corner-label ba-corner-after">After</div>
-          <div class="ba-handle" style="left:50%">
-            <div class="ba-handle-line"></div>
-            <div class="ba-handle-knob">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
-            </div>
-          </div>
-        </div>
-        <div class="ba-caption">
-          <div class="ba-caption-title">Pressure Washing — Driveway</div>
-          <div class="ba-caption-loc">Chilliwack, BC · Residential</div>
-        </div>
-      </div>
-
-      <!-- Card 4 -->
-      <div class="ba-card fade-up" style="transition-delay:0.25s;" data-ba-slider>
-        <div class="ba-slider-track">
-          <div class="ba-layer ba-after-layer">
-            <img src="/website pictures/after picture house wash.webp" alt="House after washing"/>
-          </div>
-          <div class="ba-layer ba-before-layer">
-            <img src="/website pictures/before picture house wash.webp" alt="House before washing"/>
-          </div>
-          <div class="ba-corner-label ba-corner-before">Before</div>
-          <div class="ba-corner-label ba-corner-after">After</div>
-          <div class="ba-handle" style="left:50%">
-            <div class="ba-handle-line"></div>
-            <div class="ba-handle-knob">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
-            </div>
-          </div>
-        </div>
-        <div class="ba-caption">
-          <div class="ba-caption-title">House Washing — Full Exterior</div>
-          <div class="ba-caption-loc">Surrey, BC · Residential</div>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -3179,7 +3109,7 @@
           <div class="qf-freq">
             <div class="qf-freq-item"><input type="radio" name="frequency" id="cf-fq" value="Tri-Annual" checked/><label for="cf-fq">Tri-Annual</label></div>
             <div class="qf-freq-item"><input type="radio" name="frequency" id="cf-fb" value="Bi-Annual"/><label for="cf-fb">Bi-Annual</label></div>
-            <div class="qf-freq-item"><input type="radio" name="frequency" id="cf-fm" value="Monthly"/><label for="cf-fm">Monthly</label></div>
+            <div class="qf-freq-item"><input type="radio" name="frequency" id="cf-fm" value="Quarterly"/><label for="cf-fm">Quarterly</label></div>
             <div class="qf-freq-item"><input type="radio" name="frequency" id="cf-fo" value="One-Time"/><label for="cf-fo">One-Time</label></div>
           </div>
 
@@ -3605,12 +3535,9 @@
 </script>
 <script>
   // Plan "Get Your Quote" buttons scroll to the quote form and preselect the plan's frequency.
-  document.querySelectorAll('.plan-cta').forEach(function (btn) {
+  document.querySelectorAll('.mplan-cta').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var card = btn.closest('.plan-card');
-      var freq = card && card.querySelector('.plan-freq') ? card.querySelector('.plan-freq').textContent : '';
-      var map = { biannual: 'cf-fb', quarterly: 'cf-fq', monthly: 'cf-fm' };
-      var radio = document.getElementById(map[(freq || '').trim().toLowerCase()]);
+      var radio = document.getElementById(btn.dataset.radio);
       if (radio) { radio.checked = true; radio.dispatchEvent(new Event('change', { bubbles: true })); }
       var target = document.getElementById('contact');
       if (!target) return;
