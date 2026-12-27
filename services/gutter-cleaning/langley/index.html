@@ -47,7 +47,7 @@
       "url": "https://www.goaclean.com",
       "telephone": "+12364731857",
       "email": "info@goaclean.com",
-      "address": {"@type": "PostalAddress", "addressLocality": "Chilliwack", "addressRegion": "BC", "postalCode": "V2P 6H3", "addressCountry": "CA"},
+      "address": {"@type": "PostalAddress", "streetAddress": "45547 Knight Rd", "addressLocality": "Chilliwack", "addressRegion": "BC", "postalCode": "V2R 6M3", "addressCountry": "CA"},
       "areaServed": {"@type": "City", "name": "Langley"},
       "priceRange": "$$",
       "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "205", "bestRating": "5", "worstRating": "1"}
@@ -73,7 +73,7 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "How much does gutter cleaning cost in Langley?", "acceptedAnswer": {"@type": "Answer", "text": "Gutter cleaning in Langley is priced based on the linear footage of gutters, number of storeys, and level of debris buildup. Most Langley residential homes range from $120–$280. Acreage and larger properties with heavy tree coverage may be higher. We provide free, no-obligation quotes within 2 hours. Call (236) 473-1857."}},
+        {"@type": "Question", "name": "How much does gutter cleaning cost in Langley?", "acceptedAnswer": {"@type": "Answer", "text": "Gutter cleaning in Langley is priced based on the linear footage of gutters, number of storeys, and level of debris buildup. Gutter cleaning starts at $250, our minimum for any visit. Acreage and larger properties with heavy tree coverage may be higher. We provide free, no-obligation quotes within 2 hours. Call (236) 473-1857."}},
         {"@type": "Question", "name": "How often should gutters be cleaned in Langley BC?", "acceptedAnswer": {"@type": "Answer", "text": "We recommend twice per year for most Langley properties, once in late spring after seed and pollen season, and once in late fall after the leaves have dropped. Langley properties with heavy tree coverage (especially in Fort Langley, Brookswood, and Aldergrove) may benefit from three cleans per year. Blocked gutters cause fascia rot, foundation water ingress, and basement flooding, the most common and costly home damage in the Fraser Valley."}},
         {"@type": "Question", "name": "Do you offer gutter vacuuming in Langley?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We hand-clear the trough first, then use a wet-vac on packed debris, and finish by flushing the gutters and downspouts with water. It is all part of a normal gutter clean."}},
         {"@type": "Question", "name": "Do you flush downspouts when cleaning gutters in Langley?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every gutter clean includes a full downspout flush and flow test. We run water through every downspout to confirm it is clear from top to bottom. If a downspout is blocked underground or internally, we identify it during the job and advise on next steps. Clearing the trough without flushing the downspout is an incomplete job. We never skip this step."}},
@@ -200,8 +200,6 @@ html{font-synthesis-weight:none}
 .nav-links a{text-transform:none;letter-spacing:.01em;font-size:.92rem}
 .trust-item,.stats-label,.hero-badge,.hero-eyebrow,.ba-corner-label,.footer-col-title{text-transform:none;letter-spacing:.01em;font-size:.85rem}
 .hero-eyebrow .dot{animation:none}
-.ba-handle-knob{background:var(--green)!important;box-shadow:0 2px 8px rgba(0,0,0,.5)!important}
-.ba-single{grid-template-columns:minmax(0,760px)!important}
 .benefits-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .benefits-visual::before{display:none}
 </style>
@@ -229,9 +227,11 @@ html{font-synthesis-weight:none}
         <div class="nav-dropdown-divider"></div>
         <a href="/services/gutter-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>Gutter Cleaning</a>
         <a href="/services/roof-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Roof Washing</a>
+        <a href="/services/roof-moss-removal/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#sprout"/></svg></span>Roof Moss Removal</a>
         <a href="/services/house-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>House Washing</a>
         <a href="/services/soft-washing/langley/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>Soft Washing</a>
         <a href="/services/pressure-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Pressure Washing</a>
+        <a href="/services/deck-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#fence"/></svg></span>Deck Cleaning</a>
         <div class="nav-dropdown-divider"></div>
         <a href="/services/permanent-led-lighting/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lightbulb"/></svg></span>Permanent LED Lighting</a>
       </div>
@@ -249,6 +249,7 @@ html{font-synthesis-weight:none}
         <a href="/services/commercial-exterior-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></span>All Commercial Services</a>
       </div>
     </div>
+    <a href="/pricing/">Prices</a>
     <a href="/#reviews">Reviews</a>
     <a href="/careers/">Careers</a>
     <a href="/contact/">Contact</a>
@@ -284,7 +285,7 @@ html{font-synthesis-weight:none}
       <div>
         <h2 style="font-family:'Anton',sans-serif;font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;letter-spacing:-0.01em;margin-bottom:24px;">Blocked Gutters Cost<br/>Langley Homeowners<br/>Thousands Every Year</h2>
         <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:20px;">After cleaning gutters across Walnut Grove, Brookswood, Aldergrove, and Fort Langley, we know what blocks gutters here. The combination of towering maple and cedar trees, Fraser Valley rainfall patterns averaging 1,100mm annually, and large acreage lots with surrounding vegetation means gutters in Langley fill fast, often completely blocking in a single season.</p>
-        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:20px;">When gutters back up, water doesn't just overflow. It infiltrates. Fascia boards rot from the inside out, soffits develop mould, foundation waterproofing is overwhelmed, and basements flood. A $150–$200 gutter clean prevents a $5,000–$20,000 repair bill. It is the single highest-ROI maintenance task a Langley homeowner can perform each year.</p>
+        <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:20px;">When gutters back up, water doesn't just overflow. It infiltrates. Fascia boards rot from the inside out, soffits develop mould, foundation waterproofing is overwhelmed, and basements flood. Regular cleaning costs far less than repairing that damage.</p>
         <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;">Our process goes beyond scooping debris. We <strong style="color:#fff;">hand-clear the trough, wet-vac stubborn packed matter, flush every section with water, and test every downspout</strong> for clear flow from top to outlet. We also report on any visible gutter damage, such as loose spikes, sagging sections, failing end caps, so you can address issues before they worsen.</p>
         <p style="font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.8;margin-top:20px;">Eavestrough cleaning in Langley covers the downspouts too. If moss coming off the roof keeps filling your gutters, <a href="/services/roof-washing/" style="color:var(--lime);text-decoration:underline;text-underline-offset:3px;">roof cleaning and moss removal</a> deals with the source.</p>
       </div>
@@ -321,7 +322,7 @@ html{font-synthesis-weight:none}
       <h2 style="font-family:'Anton',sans-serif;font-size:clamp(32px,4vw,56px);line-height:1;text-transform:uppercase;letter-spacing:-0.01em;">Gutter Cleaning<br/>Langley FAQs</h2>
     </div>
     <div class="faq-list">
-      <div class="faq-item"><button class="faq-q" aria-expanded="false"><h3>How much does gutter cleaning cost in Langley?</h3><div class="faq-icon">+</div></button><div class="faq-a"><p>Gutter cleaning in Langley is priced by linear footage, number of storeys, and debris load. Most Langley residential homes range from $120–$280. Acreage properties and large commercial footprints are quoted individually. We provide free, no-obligation quotes within 2 hours. Call (236) 473-1857.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false"><h3>How much does gutter cleaning cost in Langley?</h3><div class="faq-icon">+</div></button><div class="faq-a"><p>Gutter cleaning in Langley is priced by linear footage, number of storeys, and debris load. Gutter cleaning starts at $250, our minimum for any visit. Acreage properties and large commercial footprints are quoted individually. We provide free, no-obligation quotes within 2 hours. Call (236) 473-1857.</p></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false"><h3>How often should gutters be cleaned in Langley?</h3><div class="faq-icon">+</div></button><div class="faq-a"><p>Twice per year is the baseline for Langley, once in late spring after seed and pollen season, and once in late fall after the leaves have dropped. Properties in Fort Langley, Brookswood, and Aldergrove with heavy tree coverage often benefit from a third clean in mid-summer. Blocked gutters cause fascia rot, foundation flooding, and basement water ingress. Prevention is always cheaper.</p></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false"><h3>Do you offer gutter vacuuming in Langley?</h3><div class="faq-icon">+</div></button><div class="faq-a"><p>Yes. We hand-clear the trough first, then use a wet-vac on packed debris, and finish by flushing the gutters and downspouts with water. It is all part of a normal gutter clean.</p></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false"><h3>Do you flush downspouts when cleaning gutters in Langley?</h3><div class="faq-icon">+</div></button><div class="faq-a"><p>Yes, every time. We flush every downspout with water and confirm clear flow from top to outlet. A blocked downspout makes the rest of the cleaning useless because water has nowhere to go. If a downspout is blocked underground or structurally damaged, we identify it on-site and advise on next steps.</p></div></div>
@@ -363,7 +364,7 @@ html{font-synthesis-weight:none}
   <div class="footer-inner">
     <div class="footer-top">
       <div class="footer-brand"><div class="footer-logo"><img src="/brand_assets/aclean-logo-white-486.webp" alt="AClean" loading="lazy" width="399" height="126"/></div><p>Premium exterior cleaning for residential and commercial properties across the Fraser Valley. Fully insured, WorkSafeBC covered, 5-star rated.</p></div>
-      <div><div class="footer-col-title">Services</div><ul class="footer-links"><li><a href="/services/window-cleaning/">Window Cleaning</a></li><li><a href="/services/roof-washing/">Roof Washing</a></li><li><a href="/services/gutter-cleaning/">Gutter Cleaning</a></li><li><a href="/services/house-washing/">House Washing</a></li><li><a href="/services/pressure-washing/">Pressure Washing</a></li></ul></div>
+      <div><div class="footer-col-title">Services</div><ul class="footer-links"><li><a href="/services/window-cleaning/">Window Cleaning</a></li><li><a href="/services/roof-washing/">Roof Washing</a></li><li><a href="/services/gutter-cleaning/">Gutter Cleaning</a></li><li><a href="/services/house-washing/">House Washing</a></li><li><a href="/services/pressure-washing/">Pressure Washing</a></li><li><a href="/services/deck-cleaning/">Deck Cleaning</a></li><li><a href="/pricing/">Prices</a></li></ul></div>
       <div><div class="footer-col-title">Areas</div><ul class="footer-links"><li><a href="/areas/langley/">Langley</a></li><li><a href="/areas/abbotsford/">Abbotsford</a></li><li><a href="/areas/chilliwack/">Chilliwack</a></li><li><a href="/areas/surrey/">Surrey</a></li><li><a href="/areas/mission/">Mission</a></li><li><a href="/areas/agassiz/">Agassiz</a></li><li><a href="/areas/cloverdale/">Cloverdale</a></li><li><a href="/areas/cultus-lake/">Cultus Lake</a></li><li><a href="/areas/hope/">Hope</a></li><li><a href="/areas/maple-ridge/">Maple Ridge</a></li><li><a href="/areas/rosedale/">Rosedale</a></li></ul></div>
       <div><div class="footer-col-title">Company</div><ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/contact/">Get a Quote</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/terms-of-service/">Terms of Service</a></li></ul></div>
     </div>

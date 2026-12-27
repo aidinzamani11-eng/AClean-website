@@ -39,8 +39,8 @@
 <!-- ── GEO META ───────────────────────────────────────────────────────── -->
 <meta name="geo.region" content="CA-BC"/>
 <meta name="geo.placename" content="Chilliwack, British Columbia"/>
-<meta name="geo.position" content="49.15700;-121.95100"/>
-<meta name="ICBM" content="49.15700, -121.95100"/>
+<meta name="geo.position" content="49.13897;-121.96401"/>
+<meta name="ICBM" content="49.13897, -121.96401"/>
 
 <!-- ── TWITTER CARD ───────────────────────────────────────────────────── -->
 <meta name="twitter:card" content="summary_large_image"/>
@@ -77,15 +77,15 @@
       "description": "Premium exterior cleaning services for residential and commercial properties across the Fraser Valley. Specialising in window cleaning, commercial window cleaning, roof washing, power washing, pressure washing, gutter cleaning, and house washing.",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Chilliwack",
+        "streetAddress": "45547 Knight Rd", "addressLocality": "Chilliwack",
         "addressRegion": "BC",
-        "postalCode": "V2P 6H3",
+        "postalCode": "V2R 6M3",
         "addressCountry": "CA"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 49.15700,
-        "longitude": -121.95100
+        "latitude": 49.13897,
+        "longitude": -121.96401
       },
       "hasMap": "https://share.google/wl6HpDg1QWoLWawkA",
       "areaServed": [
@@ -126,6 +126,8 @@
         "itemListElement": [
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Window Cleaning", "url": "https://www.goaclean.com/services/window-cleaning/"}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Roof Washing", "url": "https://www.goaclean.com/services/roof-washing/"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Roof Moss Removal", "url": "https://www.goaclean.com/services/roof-moss-removal/"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deck Cleaning", "url": "https://www.goaclean.com/services/deck-cleaning/"}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gutter Cleaning", "url": "https://www.goaclean.com/services/gutter-cleaning/"}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "House Washing", "url": "https://www.goaclean.com/services/house-washing/"}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Pressure Washing", "url": "https://www.goaclean.com/services/pressure-washing/"}},
@@ -897,151 +899,13 @@
     50% { opacity: 0.35; transform: scale(0.6); }
   }
 
-  /* BEFORE/AFTER SLIDER */
-  .before-after-section { padding: 100px 0; background: var(--surface); }
-  .ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 56px; }
-  .ba-card {
-    border-radius: 20px;
-    overflow: hidden;
-    position: relative;
-    border: 1px solid rgba(76,187,23,0.15);
-    display: flex;
-    flex-direction: column;
-    user-select: none;
-    transition: border-color 0.2s ease;
-  }
-  .ba-card:hover { border-color: rgba(76,187,23,0.35); }
-  .ba-slider-track {
-    position: relative;
-    aspect-ratio: 4/3;
-    overflow: hidden;
-    cursor: ew-resize;
-    flex-shrink: 0;
-  }
-  .ba-layer {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .ba-before-layer {
-    background: linear-gradient(135deg, #1e1e1e 0%, #282828 100%);
-    /* clipped to left portion via JS-controlled clip-path */
-    clip-path: inset(0 50% 0 0);
-    z-index: 2;
-  }
-  .ba-after-layer {
-    background: linear-gradient(135deg, #0a1a00 0%, #0d2200 100%);
-    z-index: 1;
-  }
-  .ba-layer img {
-    position: absolute;
-    inset: 0;
-    width: 100%; height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-  }
-  .ba-watermark {
-    font-family: 'Anton', sans-serif;
-    font-size: 3rem;
-    text-transform: uppercase;
-    user-select: none;
-    pointer-events: none;
-  }
-  .ba-watermark-before { color: rgba(255,255,255,0.07); }
-  .ba-watermark-after  { color: rgba(76,187,23,0.13); }
   /* Corner labels — solid so always readable */
-  .ba-corner-label {
-    position: absolute;
-    bottom: 14px;
-    z-index: 5;
-    font-size: 0.65rem;
-    font-weight: 800;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    padding: 4px 11px;
-    border-radius: 50px;
-    font-family: 'Inter', sans-serif;
-    pointer-events: none;
-  }
-  .ba-corner-before {
-    left: 14px;
-    background: rgba(20,20,20,0.92);
-    color: rgba(255,255,255,0.75);
-    border: 1px solid rgba(255,255,255,0.18);
-  }
-  .ba-corner-after {
-    right: 14px;
-    background: var(--green);
-    color: #000;
-  }
   /* Drag handle */
-  .ba-handle {
-    position: absolute;
-    top: 0; bottom: 0;
-    width: 0;
-    z-index: 6;
-    transform: translateX(-50%);
-  }
-  .ba-handle-line {
-    position: absolute;
-    left: 0; top: 0; bottom: 0;
-    width: 2px;
-    margin-left: -1px;
-    background: linear-gradient(180deg, transparent 0%, var(--lime) 20%, var(--lime) 80%, transparent 100%);
-    pointer-events: none;
-  }
-  .ba-handle-knob {
-    position: absolute;
-    top: 50%;
-    left: 0;
-    transform: translate(-50%, -50%);
-    width: 40px; height: 40px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, var(--green), var(--lime));
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 0 24px rgba(76,187,23,0.7), 0 2px 8px rgba(0,0,0,0.5);
-    color: #000;
-    cursor: ew-resize;
-    transition: transform 0.15s ease, box-shadow 0.15s ease;
-  }
-  .ba-card:hover .ba-handle-knob {
-    transform: translate(-50%, -50%) scale(1.1);
-    box-shadow: 0 0 36px rgba(76,187,23,0.9), 0 2px 12px rgba(0,0,0,0.5);
-  }
-  .ba-shimmer {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(45deg, transparent 30%, rgba(141,255,79,0.04) 50%, transparent 70%);
-    animation: shimmer 3s ease-in-out infinite;
-    pointer-events: none;
-  }
   @keyframes shimmer {
     0% { transform: translateX(-100%); }
     100% { transform: translateX(100%); }
   }
   /* Caption bar below the slider image */
-  .ba-caption {
-    background: var(--elevated);
-    padding: 14px 18px;
-    border-top: 1px solid rgba(76,187,23,0.1);
-  }
-  .ba-caption-title {
-    font-weight: 800;
-    font-size: 0.88rem;
-    color: #fff;
-    line-height: 1.3;
-  }
-  .ba-caption-loc {
-    font-size: 0.72rem;
-    color: rgba(255,255,255,0.45);
-    margin-top: 3px;
-    font-family: 'Inter', sans-serif;
-  }
 
   /* REVIEWS */
   .reviews-section { padding: 100px 0; }
@@ -1917,7 +1781,6 @@
     .svc-feature .svc-content { padding: 26px 24px; max-width: 100%; }
     .svc-feature .svc-name { font-size: 1.55rem; }
     .svc-feature .svc-desc { max-width: 100%; font-size: 0.88rem; }
-    .ba-grid { grid-template-columns: 1fr; }
     .reviews-grid { grid-template-columns: 1fr; }
     .trust-grid { grid-template-columns: 1fr; }
     .why-grid { grid-template-columns: 1fr; }
@@ -1970,8 +1833,6 @@ html{font-synthesis-weight:none}
 .nav-links a{text-transform:none;letter-spacing:.01em;font-size:.92rem}
 .trust-item,.stats-label,.hero-badge,.hero-eyebrow,.ba-corner-label,.footer-col-title{text-transform:none;letter-spacing:.01em;font-size:.85rem}
 .hero-eyebrow .dot{animation:none}
-.ba-handle-knob{background:var(--green)!important;box-shadow:0 2px 8px rgba(0,0,0,.5)!important}
-.ba-single{grid-template-columns:minmax(0,760px)!important}
 .benefits-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .benefits-visual::before{display:none}
 </style>
@@ -2018,9 +1879,11 @@ html{font-synthesis-weight:none}
         <div class="nav-dropdown-divider"></div>
         <a href="/services/gutter-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>Gutter Cleaning</a>
         <a href="/services/roof-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Roof Washing</a>
+        <a href="/services/roof-moss-removal/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#sprout"/></svg></span>Roof Moss Removal</a>
         <a href="/services/house-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>House Washing</a>
         <a href="/services/soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>Soft Washing</a>
         <a href="/services/pressure-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Pressure Washing</a>
+        <a href="/services/deck-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#fence"/></svg></span>Deck Cleaning</a>
         <div class="nav-dropdown-divider"></div>
         <a href="/services/permanent-led-lighting/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lightbulb"/></svg></span>Permanent LED Lighting</a>
       </div>
@@ -2038,6 +1901,7 @@ html{font-synthesis-weight:none}
         <a href="/services/commercial-exterior-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></span>All Commercial Services</a>
       </div>
     </div>
+    <a href="/pricing/">Prices</a>
     <a href="/#reviews">Reviews</a>
     <a href="/careers/">Careers</a>
     <a href="/contact/">Contact</a>
@@ -2131,7 +1995,7 @@ html{font-synthesis-weight:none}
             <label class="qf-check"><input type="checkbox"/><span class="qf-check-box"></span><span class="qf-check-label">Interior Window Cleaning</span></label>
             <label class="qf-check"><input type="checkbox"/><span class="qf-check-box"></span><span class="qf-check-label">Pressure Washing</span></label>
             <label class="qf-check"><input type="checkbox"/><span class="qf-check-box"></span><span class="qf-check-label">Gutter Cleaning</span></label>
-            <label class="qf-check"><input type="checkbox"/><span class="qf-check-box"></span><span class="qf-check-label">Gutter Guards</span></label>
+            <label class="qf-check"><input type="checkbox"/><span class="qf-check-box"></span><span class="qf-check-label">Deck Cleaning</span></label>
             <label class="qf-check"><input type="checkbox"/><span class="qf-check-box"></span><span class="qf-check-label">Roof Washing</span></label>
             <label class="qf-check"><input type="checkbox"/><span class="qf-check-box"></span><span class="qf-check-label">House Washing</span></label>
             <label class="qf-check"><input type="checkbox"/><span class="qf-check-box"></span><span class="qf-check-label">Solar Panels</span></label>
@@ -2247,7 +2111,7 @@ html{font-synthesis-weight:none}
           <li><a href="/services/pure-water-window-cleaning/">Pure Water Cleaning</a></li>
           <li><a href="/services/roof-washing/">Roof Washing</a></li>
           <li><a href="/services/gutter-cleaning/">Gutter Cleaning</a></li>
-          <li><a href="/services/pressure-washing/">Pressure Washing</a></li>
+          <li><a href="/services/pressure-washing/">Pressure Washing</a></li><li><a href="/services/deck-cleaning/">Deck Cleaning</a></li><li><a href="/pricing/">Prices</a></li>
           <li><a href="/services/house-washing/">House Washing</a></li>
           <li><a href="/services/permanent-led-lighting/">LED Lighting</a></li>
         </ul>
@@ -2273,7 +2137,7 @@ html{font-synthesis-weight:none}
         <address style="font-style:normal;">
           <ul class="footer-links">
             <li><strong style="color:rgba(255,255,255,0.7);font-size:0.85rem;">AClean</strong></li>
-            <li style="color:rgba(255,255,255,0.35);font-size:0.82rem;font-family:'Inter',sans-serif;margin-bottom:8px;">Chilliwack, BC, Canada</li>
+            <li style="color:rgba(255,255,255,0.35);font-size:0.82rem;font-family:'Inter',sans-serif;margin-bottom:8px;">45547 Knight Rd<br/>Chilliwack, BC V2R 6M3</li>
             <li><a href="tel:+12364731857">(236) 473-1857</a></li>
             <li><a href="mailto:info@goaclean.com">info@goaclean.com</a></li>
           </ul>
@@ -2506,45 +2370,6 @@ html{font-synthesis-weight:none}
     });
   });
 
-  // ── BEFORE/AFTER DRAG SLIDERS ──────────────────────────────────────────
-  document.querySelectorAll('[data-ba-slider]').forEach(card => {
-    const track = card.querySelector('.ba-slider-track');
-    const beforeLayer = card.querySelector('.ba-before-layer');
-    const handle = card.querySelector('.ba-handle');
-    let pct = 50;
-    let dragging = false;
-
-    function setPosition(x) {
-      const rect = track.getBoundingClientRect();
-      pct = Math.min(100, Math.max(0, ((x - rect.left) / rect.width) * 100));
-      beforeLayer.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
-      handle.style.left = pct + '%';
-    }
-
-    // Set initial position
-    setPosition(track.getBoundingClientRect().left + track.getBoundingClientRect().width * 0.5);
-
-    // Mouse
-    track.addEventListener('mousedown', e => { dragging = true; setPosition(e.clientX); e.preventDefault(); });
-    window.addEventListener('mousemove', e => { if (dragging) setPosition(e.clientX); });
-    window.addEventListener('mouseup', () => { dragging = false; });
-
-    // Touch
-    track.addEventListener('touchstart', e => { dragging = true; setPosition(e.touches[0].clientX); e.preventDefault(); }, { passive: false });
-    window.addEventListener('touchmove', e => { if (dragging) setPosition(e.touches[0].clientX); }, { passive: true });
-    window.addEventListener('touchend', () => { dragging = false; });
-  });
-  // Re-init slider positions after layout settles (fonts/images may shift dims)
-  setTimeout(() => {
-    document.querySelectorAll('[data-ba-slider]').forEach(card => {
-      const track = card.querySelector('.ba-slider-track');
-      const beforeLayer = card.querySelector('.ba-before-layer');
-      const handle = card.querySelector('.ba-handle');
-      const rect = track.getBoundingClientRect();
-      beforeLayer.style.clipPath = 'inset(0 50% 0 0)';
-      handle.style.left = '50%';
-    });
-  }, 900);
 </script>
 <script>
   // Bulletproof quote-form pills. Selection normally relies on native label[for] +

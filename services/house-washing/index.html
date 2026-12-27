@@ -24,7 +24,7 @@
 <meta property="og:site_name" content="AClean"/>
 <meta property="og:title" content="House Washing Fraser Valley | AClean"/>
 <meta property="og:description" content="Full exterior soft-wash treatments for siding, stucco, brick, and painted surfaces across Fraser Valley homes. Fully insured, 5-star rated."/>
-<meta property="og:image" content="https://www.goaclean.com/website%20pictures/after%20picture%20house%20wash.webp"/>
+<meta property="og:image" content="https://www.goaclean.com/website%20pictures/opt/house-job-hero.webp"/>
 <meta property="og:locale" content="en_CA"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="House Washing Fraser Valley | AClean"/>
@@ -214,26 +214,6 @@
   .trust-item .ti { color:var(--lime); }
   .trust-sep { color:rgba(76,187,23,0.38); font-size:0.5rem; padding:0 2px; flex-shrink:0; }
 
-  /* BEFORE/AFTER SLIDER */
-  .before-after-section { padding:100px 0; background:var(--surface); }
-  .ba-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:56px; }
-  .ba-card { border-radius:20px; overflow:hidden; position:relative; border:1px solid rgba(76,187,23,0.15); display:flex; flex-direction:column; user-select:none; transition:border-color 0.2s ease; }
-  .ba-card:hover { border-color:rgba(76,187,23,0.35); }
-  .ba-slider-track { position:relative; aspect-ratio:4/3; overflow:hidden; cursor:ew-resize; flex-shrink:0; }
-  .ba-layer { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; }
-  .ba-before-layer { clip-path:inset(0 50% 0 0); z-index:2; }
-  .ba-after-layer { z-index:1; }
-  .ba-layer img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; display:block; }
-  .ba-corner-label { position:absolute; bottom:14px; z-index:5; font-size:0.65rem; font-weight:800; letter-spacing:0.14em; text-transform:uppercase; padding:4px 11px; border-radius:50px; font-family:'Inter',sans-serif; pointer-events:none; }
-  .ba-corner-before { left:14px; background:rgba(20,20,20,0.92); color:rgba(255,255,255,0.75); border:1px solid rgba(255,255,255,0.18); }
-  .ba-corner-after { right:14px; background:#4CBB17; color:#000; }
-  .ba-handle { position:absolute; top:0; bottom:0; width:0; z-index:6; transform:translateX(-50%); }
-  .ba-handle-line { position:absolute; left:0; top:0; bottom:0; width:2px; margin-left:-1px; background:linear-gradient(180deg,transparent 0%,#8DFF4F 20%,#8DFF4F 80%,transparent 100%); pointer-events:none; }
-  .ba-handle-knob { position:absolute; top:50%; left:0; transform:translate(-50%,-50%); width:40px; height:40px; border-radius:50%; background:linear-gradient(135deg,#4CBB17,#8DFF4F); display:flex; align-items:center; justify-content:center; box-shadow:0 0 24px rgba(76,187,23,0.7),0 2px 8px rgba(0,0,0,0.5); color:#000; cursor:ew-resize; transition:transform 0.15s ease,box-shadow 0.15s ease; }
-  .ba-card:hover .ba-handle-knob { transform:translate(-50%,-50%) scale(1.1); box-shadow:0 0 36px rgba(76,187,23,0.9),0 2px 12px rgba(0,0,0,0.5); }
-  .ba-caption { background:#1c1c1c; padding:14px 18px; border-top:1px solid rgba(76,187,23,0.1); }
-  .ba-caption-title { font-weight:800; font-size:0.88rem; color:#fff; line-height:1.3; }
-  .ba-caption-loc { font-size:0.72rem; color:rgba(255,255,255,0.45); margin-top:3px; font-family:'Inter',sans-serif; }
 
 @media(max-width:768px){.hero-bg{background-image:radial-gradient(ellipse 80% 60% at 60% 40%,rgba(76,187,23,0.12) 0%,transparent 60%),radial-gradient(ellipse 50% 80% at 80% 80%,rgba(76,187,23,0.06) 0%,transparent 50%),radial-gradient(ellipse 60% 50% at 10% 50%,rgba(0,0,0,0.8) 0%,transparent 70%),linear-gradient(to bottom,rgba(0,0,0,0.72) 0%,rgba(0,0,0,0.48) 40%,rgba(0,0,0,0.72) 100%),url('/website pictures/opt/web-hero-pic-hero-m.webp');}}
 </style>
@@ -274,8 +254,6 @@ html{font-synthesis-weight:none}
 .nav-links a{text-transform:none;letter-spacing:.01em;font-size:.92rem}
 .trust-item,.stats-label,.hero-badge,.hero-eyebrow,.ba-corner-label,.footer-col-title{text-transform:none;letter-spacing:.01em;font-size:.85rem}
 .hero-eyebrow .dot{animation:none}
-.ba-handle-knob{background:var(--green)!important;box-shadow:0 2px 8px rgba(0,0,0,.5)!important}
-.ba-single{grid-template-columns:minmax(0,760px)!important}
 .benefits-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .benefits-visual::before{display:none}
 </style>
@@ -300,9 +278,11 @@ html{font-synthesis-weight:none}
         <div class="nav-dropdown-divider"></div>
         <a href="/services/gutter-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#leaf"/></svg></span>Gutter Cleaning</a>
         <a href="/services/roof-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>Roof Washing</a>
+        <a href="/services/roof-moss-removal/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#sprout"/></svg></span>Roof Moss Removal</a>
         <a href="/services/house-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#house"/></svg></span>House Washing</a>
         <a href="/services/soft-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#waves"/></svg></span>Soft Washing</a>
         <a href="/services/pressure-washing/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#zap"/></svg></span>Pressure Washing</a>
+        <a href="/services/deck-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#fence"/></svg></span>Deck Cleaning</a>
         <div class="nav-dropdown-divider"></div>
         <a href="/services/permanent-led-lighting/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#lightbulb"/></svg></span>Permanent LED Lighting</a>
       </div>
@@ -320,6 +300,7 @@ html{font-synthesis-weight:none}
         <a href="/services/commercial-exterior-cleaning/"><span class="ddicon"><svg class="ic" aria-hidden="true"><use href="/icons.svg#building-2"/></svg></span>All Commercial Services</a>
       </div>
     </div>
+    <a href="/pricing/">Prices</a>
     <a href="/#reviews">Reviews</a>
     <a href="/careers/">Careers</a>
     <a href="/contact/">Contact</a>
@@ -411,27 +392,6 @@ html{font-synthesis-weight:none}
   </div>
 </section>
 
-<!-- BEFORE/AFTER -->
-<section class="before-after-section" id="results">
-  <div class="section-inner">
-    <div class="fade-up">
-      <h2 class="section-title">Before &amp; After</h2>
-      <p class="section-desc">See the difference professional-grade cleaning makes. Drag the slider to reveal the transformation.</p>
-    </div>
-    <div class="ba-grid ba-single">
-      <div class="ba-card fade-up" data-ba-slider>
-        <div class="ba-slider-track">
-          <div class="ba-layer ba-after-layer"><img src="/website pictures/after picture house wash.webp" srcset="/website%20pictures/opt/after-picture-house-wash-640.webp 640w, /website%20pictures/after%20picture%20house%20wash.webp 1523w" sizes="(max-width: 768px) 92vw, 580px" alt="Clean white vinyl siding after house washing" loading="lazy" width="1523" height="1033"/></div>
-          <div class="ba-layer ba-before-layer"><img src="/website pictures/before picture house wash.webp" srcset="/website%20pictures/opt/before-picture-house-wash-640.webp 640w, /website%20pictures/before%20picture%20house%20wash.webp 1526w" sizes="(max-width: 768px) 92vw, 580px" alt="Vinyl siding covered in green algae before house washing" loading="lazy" width="1526" height="1031"/></div>
-          <div class="ba-corner-label ba-corner-before">Before</div>
-          <div class="ba-corner-label ba-corner-after">After</div>
-          <div class="ba-handle" style="left:50%"><div class="ba-handle-line"></div><div class="ba-handle-knob"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg></div></div>
-        </div>
-        <div class="ba-caption"><div class="ba-caption-title">House Washing, Full Exterior</div><div class="ba-caption-loc">Surrey, BC · Residential</div></div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section class="process-section" id="process">
   <div class="section-inner">
@@ -580,7 +540,7 @@ html{font-synthesis-weight:none}
           <li><a href="/services/pure-water-window-cleaning/">Pure Water Cleaning</a></li>
           <li><a href="/services/roof-washing/">Roof Washing</a></li>
           <li><a href="/services/gutter-cleaning/">Gutter Cleaning</a></li>
-          <li><a href="/services/pressure-washing/">Pressure Washing</a></li>
+          <li><a href="/services/pressure-washing/">Pressure Washing</a></li><li><a href="/services/deck-cleaning/">Deck Cleaning</a></li><li><a href="/pricing/">Prices</a></li>
           <li><a href="/services/house-washing/">House Washing</a></li>
           <li><a href="/services/permanent-led-lighting/">LED Lighting</a></li>
         </ul>
@@ -606,7 +566,7 @@ html{font-synthesis-weight:none}
         <address style="font-style:normal;">
           <ul class="footer-links">
             <li><strong style="color:rgba(255,255,255,0.7);font-size:0.85rem;">AClean</strong></li>
-            <li style="color:rgba(255,255,255,0.35);font-size:0.82rem;font-family:'Inter',sans-serif;margin-bottom:8px;">Chilliwack, BC, Canada</li>
+            <li style="color:rgba(255,255,255,0.35);font-size:0.82rem;font-family:'Inter',sans-serif;margin-bottom:8px;">45547 Knight Rd<br/>Chilliwack, BC V2R 6M3</li>
             <li><a href="tel:+12364731857">(236) 473-1857</a></li>
             <li><a href="mailto:info@goaclean.com">info@goaclean.com</a></li>
           </ul>
@@ -629,32 +589,6 @@ html{font-synthesis-weight:none}
   document.getElementById('yr').textContent=new Date().getFullYear();
   document.querySelectorAll('.faq-q').forEach(btn=>{btn.addEventListener('click',()=>{const item=btn.closest('.faq-item');const isOpen=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-q').setAttribute('aria-expanded','false');});if(!isOpen){item.classList.add('open');btn.setAttribute('aria-expanded','true');}});});
 
-  // ── BEFORE/AFTER DRAG SLIDERS ──────────────────────────────────────────
-  document.querySelectorAll('[data-ba-slider]').forEach(card => {
-    const track = card.querySelector('.ba-slider-track');
-    const beforeLayer = card.querySelector('.ba-before-layer');
-    const handle = card.querySelector('.ba-handle');
-    let dragging = false;
-    function setPos(x) {
-      const r = track.getBoundingClientRect();
-      const pct = Math.min(100, Math.max(0, ((x - r.left) / r.width) * 100));
-      beforeLayer.style.clipPath = `inset(0 ${100-pct}% 0 0)`;
-      handle.style.left = pct + '%';
-    }
-    setPos(track.getBoundingClientRect().left + track.getBoundingClientRect().width * 0.5);
-    track.addEventListener('mousedown', e => { dragging=true; setPos(e.clientX); e.preventDefault(); });
-    window.addEventListener('mousemove', e => { if(dragging) setPos(e.clientX); });
-    window.addEventListener('mouseup', () => { dragging=false; });
-    track.addEventListener('touchstart', e => { dragging=true; setPos(e.touches[0].clientX); e.preventDefault(); }, {passive:false});
-    window.addEventListener('touchmove', e => { if(dragging) setPos(e.touches[0].clientX); }, {passive:true});
-    window.addEventListener('touchend', () => { dragging=false; });
-  });
-  setTimeout(() => {
-    document.querySelectorAll('[data-ba-slider]').forEach(card => {
-      card.querySelector('.ba-before-layer').style.clipPath = 'inset(0 50% 0 0)';
-      card.querySelector('.ba-handle').style.left = '50%';
-    });
-  }, 900);
 </script>
 <script id="nav-unify-js">(function(){var b=document.querySelector('.mobile-menu-btn'),n=document.querySelector('.nav-links');if(b&&n){b.addEventListener('click',function(){b.classList.toggle('open');n.classList.toggle('open');});n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){b.classList.remove('open');n.classList.remove('open');});});}})();</script>
 </body>
