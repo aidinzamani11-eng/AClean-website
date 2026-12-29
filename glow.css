@@ -9,8 +9,8 @@
    ============================================================ */
 
 :root {
-  --glow-green: 76, 187, 23;     /* #4CBB17 as RGB */
-  --glow-lime: 141, 255, 79;     /* #8DFF4F as RGB */
+  --glow-green: 74, 184, 72;     /* #4AB848 as RGB */
+  --glow-lime: 107, 211, 104;     /* #6BD368 as RGB */
   --glow-card-rest: 0.16;        /* card outline opacity at rest */
   --glow-card-hover: 0.55;       /* card outline opacity on hover */
 }
